@@ -1,0 +1,52 @@
+name: Arena Budgetly Capture
+
+on:
+  push:
+    branches:
+      - arena/0189984c-hyperframes-motiongraphic
+    paths:
+      - .github/workflows/arena-budgetly-capture.yml
+      - scripts/arena-budgetly-capture.mjs
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arena-budgetly-capture
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out capture script
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Playwright
+        run: |
+          mkdir -p .capture-runner
+          cp scripts/arena-budgetly-capture.mjs .capture-runner/capture.mjs
+          npm install --prefix .capture-runner playwright
+
+      - name: Install Chromium
+        run: cd .capture-runner && npx playwright install --with-deps chromium
+
+      - name: Record the live Budgetly calculator
+        run: cd .capture-runner && node capture.mjs
+
+      - name: Upload genuine footage and metadata
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: budgetly-real-footage
+          path: .capture-runner/capture-output/
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
