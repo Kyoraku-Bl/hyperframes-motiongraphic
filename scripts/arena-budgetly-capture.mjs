@@ -21,12 +21,12 @@ const targets = [
   { id: '01-free', text: 'Free · no account · nothing saved', hold: 1800 },
   { id: '02-title', text: 'COD & E-commerce Profit Calculator', hold: 1500 },
   { id: '03-gross-revenue', text: 'Gross revenue', hold: 1800 },
-  { id: '04-product-cost', text: 'COGS', hold: 1800 },
-  { id: '05-ad-spend', text: 'Ad spend', hold: 1800 },
+  { id: '04-product-cost', text: 'COGS / product cost', hold: 1800 },
+  { id: '05-ad-spend', text: 'Ad spend (Meta / TikTok)', hold: 1800 },
   { id: '06-gateway-fees', text: 'Gateway & FX fees', hold: 1800 },
   { id: '07-returns', text: 'Returns / COD refusal rate', hold: 2000 },
   { id: '08-net-profit', text: 'E-com & COD — Net profit', fallback: 'Net profit', hold: 2600 },
-  { id: '09-net-margin', text: 'Net margin', hold: 2000 },
+  { id: '09-net-margin', text: 'Net margin %', hold: 2000 },
   { id: '10-break-even-roas', text: 'Break-even ROAS', hold: 2400 },
   { id: '11-real-money', text: 'Real money kept per $1', hold: 2000 },
   { id: '12-free-revisit', text: 'Free · no account · nothing saved', hold: 1800 },
@@ -34,12 +34,14 @@ const targets = [
 
 async function findVisibleText(page, target) {
   const candidates = [target.text, target.fallback].filter(Boolean);
-  for (const text of candidates) {
-    const locator = page.getByText(text, { exact: false });
-    const count = await locator.count();
-    for (let index = 0; index < count; index += 1) {
-      const candidate = locator.nth(index);
-      if (await candidate.isVisible()) return candidate;
+  for (const exact of [true, false]) {
+    for (const text of candidates) {
+      const locator = page.getByText(text, { exact });
+      const count = await locator.count();
+      for (let index = 0; index < count; index += 1) {
+        const candidate = locator.nth(index);
+        if (await candidate.isVisible()) return candidate;
+      }
     }
   }
   throw new Error(`Could not find visible text for ${target.id}: ${candidates.join(' | ')}`);
@@ -109,6 +111,17 @@ async function captureRun(browser, mode) {
     run.initialBodyText = (await page.locator('body').innerText()).slice(0, 12000);
     await page.waitForTimeout(1400);
     await installGuideCursor(page);
+    const essentialOnly = page.getByRole('button', { name: 'Essential only', exact: true }).first();
+    run.cookieDismissed = false;
+    if (await essentialOnly.isVisible()) {
+      const cookieBox = await essentialOnly.boundingBox();
+      if (cookieBox) {
+        await page.mouse.move(cookieBox.x + cookieBox.width / 2, cookieBox.y + cookieBox.height / 2, { steps: 18 });
+        await page.mouse.click(cookieBox.x + cookieBox.width / 2, cookieBox.y + cookieBox.height / 2);
+        run.cookieDismissed = true;
+        await page.waitForTimeout(600);
+      }
+    }
     await page.mouse.move(viewport.width - 70, viewport.height - 70);
     await page.waitForTimeout(400);
 
@@ -164,65 +177,74 @@ async function captureRun(browser, mode) {
     throw error;
   }
 
-  await context.close();
-  const rawVideo = await video.path();
-  const rawCopy = path.join(rawDir, `budgetly-${mode}-raw.webm`);
-  await copyFile(rawVideo, rawCopy);
-  const mp4 = path.join(outputDir, `budgetly-${mode}.mp4`);
-  const trimSeconds = Math.max(0, (run.loadMs ?? 0) / 1000).toFixed(3);
-  execFileSync(
-    'ffmpeg',
-    [
-      '-hide_banner',
-      '-loglevel',
-      'error',
-      '-y',
-      '-i',
-      rawCopy,
-      '-ss',
-      trimSeconds,
-      '-an',
-      '-r',
-      '30',
-      '-g',
-      '30',
-      '-keyint_min',
-      '30',
-      '-sc_threshold',
-      '0',
-      '-c:v',
-      'libx264',
-      '-preset',
-      'veryfast',
-      '-crf',
-      '18',
-      '-pix_fmt',
-      'yuv420p',
-      '-movflags',
-      '+faststart',
-      mp4,
-    ],
-    { stdio: 'inherit' },
-  );
-  run.video = path.basename(mp4);
-  run.trimSeconds = Number(trimSeconds);
-  run.probe = JSON.parse(
-    execFileSync(
-      'ffprobe',
-      [
-        '-v',
-        'error',
-        '-show_entries',
-        'format=duration,size:stream=codec_name,width,height,r_frame_rate',
-        '-of',
-        'json',
-        mp4,
-      ],
-      { encoding: 'utf8' },
-    ),
-  );
+  try {
+    await context.close();
+    const rawVideo = await video.path();
+    const webm = path.join(outputDir, `budgetly-${mode}.webm`);
+    await copyFile(rawVideo, webm);
+    run.video = path.basename(webm);
+    run.trimSeconds = Math.max(0, (run.loadMs ?? 0) / 1000);
+    const mp4 = path.join(outputDir, `budgetly-${mode}.mp4`);
+    try {
+      execFileSync(
+        'ffmpeg',
+        [
+          '-hide_banner',
+          '-loglevel',
+          'error',
+          '-y',
+          '-i',
+          webm,
+          '-ss',
+          run.trimSeconds.toFixed(3),
+          '-an',
+          '-r',
+          '30',
+          '-g',
+          '30',
+          '-keyint_min',
+          '30',
+          '-sc_threshold',
+          '0',
+          '-c:v',
+          'libx264',
+          '-preset',
+          'veryfast',
+          '-crf',
+          '18',
+          '-pix_fmt',
+          'yuv420p',
+          '-movflags',
+          '+faststart',
+          mp4,
+        ],
+        { stdio: 'inherit' },
+      );
+      run.mp4 = path.basename(mp4);
+      run.probe = JSON.parse(
+        execFileSync(
+          'ffprobe',
+          [
+            '-v',
+            'error',
+            '-show_entries',
+            'format=duration,size:stream=codec_name,width,height,r_frame_rate',
+            '-of',
+            'json',
+            mp4,
+          ],
+          { encoding: 'utf8' },
+        ),
+      );
+    } catch (error) {
+      run.errors.push({ target: 'postprocess', message: error instanceof Error ? error.stack : String(error) });
+      console.error(`${mode}: local WebM preserved; MP4 conversion failed`);
+    }
+  } catch (error) {
+    run.errors.push({ target: 'video', message: error instanceof Error ? error.stack : String(error) });
+  }
   await writeFile(path.join(outputDir, 'metadata.json'), JSON.stringify(report, null, 2));
-  console.log(`${mode}: saved ${mp4}`);
+  console.log(`${mode}: capture finished with ${run.targets.length} guided targets`);
 }
 
 const browser = await chromium.launch({ headless: true, args: ['--no-sandbox'] });
