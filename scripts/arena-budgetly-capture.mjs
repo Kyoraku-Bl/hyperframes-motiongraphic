@@ -96,11 +96,17 @@ async function captureRun(browser, mode) {
     const started = Date.now();
     const response = await page.goto(TARGET_URL, { waitUntil: 'domcontentloaded', timeout: 90000 });
     run.httpStatus = response?.status() ?? null;
+    await page
+      .getByText(targets[1].text, { exact: false })
+      .first()
+      .waitFor({ state: 'visible', timeout: 30000 });
     const titleLocator = await findVisibleText(page, targets[1]);
-    await titleLocator.waitFor({ state: 'visible', timeout: 30000 });
+    await titleLocator.waitFor({ state: 'visible', timeout: 5000 });
     run.loadMs = Date.now() - started;
+    const contentStarted = Date.now();
     run.title = await page.title();
     run.url = page.url();
+    run.initialBodyText = (await page.locator('body').innerText()).slice(0, 12000);
     await page.waitForTimeout(1400);
     await installGuideCursor(page);
     await page.mouse.move(viewport.width - 70, viewport.height - 70);
@@ -119,33 +125,40 @@ async function captureRun(browser, mode) {
     );
 
     for (const target of targets) {
-      const locator = await findVisibleText(page, target);
-      await locator.evaluate((element) => {
-        element.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
-      });
-      await page.waitForTimeout(850);
-      const box = await locator.boundingBox();
-      if (!box) throw new Error(`No bounding box for ${target.id}`);
-      const x = Math.max(8, Math.min(viewport.width - 20, box.x + Math.min(46, box.width / 2)));
-      const y = Math.max(8, Math.min(viewport.height - 20, box.y + box.height / 2));
-      await page.mouse.move(x, y, { steps: 24 });
-      await page.waitForTimeout(target.hold);
-      const screenshot = path.join(screenshotDir, `${mode}-${target.id}.png`);
-      await page.screenshot({ path: screenshot, fullPage: false });
-      run.targets.push({
-        ...target,
-        matchedText: (await locator.innerText()).slice(0, 300),
-        box,
-        cursor: { x, y },
-        scrollY: await page.evaluate(() => window.scrollY),
-        screenshot: path.relative(outputDir, screenshot),
-      });
-      console.log(`${mode}: captured ${target.id}`);
+      try {
+        const locator = await findVisibleText(page, target);
+        await locator.evaluate((element) => {
+          element.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+        });
+        await page.waitForTimeout(850);
+        const box = await locator.boundingBox();
+        if (!box) throw new Error(`No bounding box for ${target.id}`);
+        const x = Math.max(8, Math.min(viewport.width - 20, box.x + Math.min(46, box.width / 2)));
+        const y = Math.max(8, Math.min(viewport.height - 20, box.y + box.height / 2));
+        await page.mouse.move(x, y, { steps: 24 });
+        await page.waitForTimeout(target.hold);
+        const screenshot = path.join(screenshotDir, `${mode}-${target.id}.png`);
+        await page.screenshot({ path: screenshot, fullPage: false });
+        run.targets.push({
+          ...target,
+          matchedText: (await locator.innerText()).slice(0, 300),
+          box,
+          cursor: { x, y },
+          scrollY: await page.evaluate(() => window.scrollY),
+          offsetSeconds: (Date.now() - contentStarted) / 1000,
+          screenshot: path.relative(outputDir, screenshot),
+        });
+        console.log(`${mode}: captured ${target.id}`);
+      } catch (error) {
+        const message = error instanceof Error ? error.stack : String(error);
+        run.errors.push({ target: target.id, message });
+        console.error(`${mode}: ${target.id}: ${message}`);
+      }
     }
 
     run.bodyText = (await page.locator('body').innerText()).slice(0, 12000);
   } catch (error) {
-    run.errors.push(error instanceof Error ? error.stack : String(error));
+    run.errors.push({ target: 'fatal', message: error instanceof Error ? error.stack : String(error) });
     await writeFile(path.join(outputDir, 'metadata.json'), JSON.stringify(report, null, 2));
     await context.close();
     throw error;
@@ -169,6 +182,14 @@ async function captureRun(browser, mode) {
       '-ss',
       trimSeconds,
       '-an',
+      '-r',
+      '30',
+      '-g',
+      '30',
+      '-keyint_min',
+      '30',
+      '-sc_threshold',
+      '0',
       '-c:v',
       'libx264',
       '-preset',

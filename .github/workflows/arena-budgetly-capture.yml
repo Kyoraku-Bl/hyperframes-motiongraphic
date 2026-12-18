@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: arena-budgetly-capture
@@ -23,6 +23,9 @@ jobs:
     steps:
       - name: Check out capture script
         uses: actions/checkout@v4
+        with:
+          ref: arena/0189984c-hyperframes-motiongraphic
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -41,12 +44,19 @@ jobs:
       - name: Record the live Budgetly calculator
         run: cd .capture-runner && node capture.mjs
 
-      - name: Upload genuine footage and metadata
+      - name: Publish capture through Git for sandbox retrieval
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: budgetly-real-footage
-          path: .capture-runner/capture-output/
-          if-no-files-found: error
-          retention-days: 3
-          compression-level: 0
+        run: |
+          if [ -d .capture-runner/capture-output ]; then
+            rm -rf capture-output
+            cp -r .capture-runner/capture-output capture-output
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add capture-output
+            if ! git diff --cached --quiet; then
+              git commit -m "[skip ci] chore: publish temporary Budgetly capture"
+              git push origin HEAD:arena/0189984c-hyperframes-motiongraphic
+            fi
+          else
+            echo "No capture output was produced"
+          fi
