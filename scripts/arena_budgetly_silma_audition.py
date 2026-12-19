@@ -135,7 +135,9 @@ def strip_marks(text: str) -> str:
 
 def normalize_for_comparison(text: str) -> str:
     text = strip_marks(text).strip().lower()
-    text = re.sub(r"[^\w\u0600-\u06ff]+", " ", text, flags=re.UNICODE)
+    # Unicode \w already preserves Arabic letters. Adding the whole Arabic
+    # block would also preserve Arabic punctuation (، and ؟) as word tokens.
+    text = re.sub(r"[^\w]+", " ", text, flags=re.UNICODE)
     return " ".join(text.split())
 
 

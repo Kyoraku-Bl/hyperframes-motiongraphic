@@ -285,10 +285,51 @@
     ],
     "recognizedText": "واشك تبع بزاف ولكن باقي ما عرفش حال كيبقى ليك فالأخير.",
     "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
-    "characterSimilarity": 0.9369369369369369,
-    "wordErrorRate": 0.5454545454545454,
+    "characterSimilarity": 0.9541284403669725,
+    "wordErrorRate": 0.36363636363636365,
     "wordCount": 11,
-    "interpretationLimit": "ASR similarity is not accent validation, listening approval, or linguistic certification."
+    "interpretationLimit": "ASR similarity is not accent validation, listening approval, or linguistic certification.",
+    "normalizedExpectedText": "واش كتبيع بزاف ولكن باقي ما عارفش شحال كيبقى ليك فالأخير",
+    "normalizedRecognizedText": "واشك تبع بزاف ولكن باقي ما عرفش حال كيبقى ليك فالأخير",
+    "expectedWordTokens": [
+      "واش",
+      "كتبيع",
+      "بزاف",
+      "ولكن",
+      "باقي",
+      "ما",
+      "عارفش",
+      "شحال",
+      "كيبقى",
+      "ليك",
+      "فالأخير"
+    ],
+    "recognizedWordTokens": [
+      "واشك",
+      "تبع",
+      "بزاف",
+      "ولكن",
+      "باقي",
+      "ما",
+      "عرفش",
+      "حال",
+      "كيبقى",
+      "ليك",
+      "فالأخير"
+    ],
+    "levenshteinDistance": 4,
+    "metricNormalization": "version 2: remove tashkeel and punctuation; preserve Unicode letters; whitespace tokenization",
+    "metricInterpretation": "Levenshtein word edits divided by expected word count. ASR errors are not proof of TTS errors, accent quality, or listening approval.",
+    "metricRecovery": {
+      "normalizationVersion": 2,
+      "reason": "Version 1 retained Arabic comma/question mark inside the Unicode Arabic block and counted punctuation as word errors.",
+      "previousCharacterSimilarity": 0.9369369369369369,
+      "previousWordErrorRate": 0.5454545454545454,
+      "recomputedFrom": "Stored unbiased ASR expected/recognized transcripts only",
+      "asrRerun": false,
+      "audioChanged": false,
+      "recomputedAt": "2026-12-19T16:05:16Z"
+    }
   },
   "finishedAt": "2026-12-19T16:03:54Z"
 }
