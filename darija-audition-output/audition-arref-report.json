@@ -1,0 +1,95 @@
+{
+  "variant": "synthetic Arabic male reference; edge-silence trim and uniform tempo only if required",
+  "purpose": "One-line technical audition only; not inserted into the reel and not approved for publication.",
+  "createdAt": "2026-12-19T15:54:58Z",
+  "approval": "pending-human-Moroccan-listening",
+  "anonymousPublicApi": true,
+  "space": {
+    "id": "silma-ai/silma-tts-v1-demo",
+    "revision": "fa37bc0dd1e7320cd19776278f78b9beebeebf41",
+    "endpoint": "/do_inference"
+  },
+  "synthesisModel": {
+    "id": "silma-ai/silma-tts",
+    "documentedRevision": "226dd7a65cadf51f9a6dbe3953fc89003b3844d5",
+    "license": "Apache-2.0",
+    "advertisedLanguages": [
+      "ar",
+      "en"
+    ],
+    "darijaSupportClaimed": false,
+    "hostedAppPinsModelRevision": false
+  },
+  "reference": {
+    "modelId": "audarai/Audar-TTS-V1-Flash",
+    "revision": "addf2d80538edab4de2103843678825bc11ddce1",
+    "file": "samples/demo_male_1_ar.wav",
+    "expectedSha256": "5b5178a399f3106d4fca48f2090546631bf4d96b6babfe56914c08f141d84164",
+    "voice": "demo_male_1",
+    "gender": "male",
+    "synthetic": true,
+    "realPersonCloningConsentRequired": false,
+    "license": "AudarAI Open License v1.0; gallery voices explicitly free to use",
+    "licenseUrl": "https://www.audarai.com/license/audarai-open-license-v1.0/",
+    "captionSource": "https://huggingface.co/audarai/Audar-TTS-V1-Flash/blob/addf2d80538edab4de2103843678825bc11ddce1/README.md#voice-gallery",
+    "publishedCaption": "لا يمكنني الانتظار لأخبرك — [excited] لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، [laughs] وصدّقني، إنه أجمل شعورٍ على الإطلاق!",
+    "spokenTranscript": "لا يمكنني الانتظار لأخبرك — لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، وصدّقني، إنه أجمل شعورٍ على الإطلاق!",
+    "transcriptNote": "Removed only inline expression control tags; the model card says tags are highlighted, not spoken. No words are cut or reordered.",
+    "removedControlTags": [
+      "[excited]",
+      "[laughs]"
+    ],
+    "sha256Verified": true,
+    "sourceProbe": {
+      "durationSeconds": 10.34,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11717338930534026,
+      "peak": 0.911102294921875,
+      "bytes": 496364,
+      "sha256": "5b5178a399f3106d4fca48f2090546631bf4d96b6babfe56914c08f141d84164"
+    },
+    "processing": [
+      {
+        "operation": "trim-only-edge-silence",
+        "thresholdRelativeDb": -50,
+        "startSeconds": 0.0,
+        "endSeconds": 10.34,
+        "leadingPadSeconds": 0.05,
+        "trailingPadSeconds": 0.08,
+        "internalCuts": 0
+      },
+      {
+        "operation": "uniform-tempo-whole-file",
+        "atempo": 1.3256410256410256,
+        "targetDurationSeconds": 7.8,
+        "internalCuts": 0,
+        "pitchShift": "none (FFmpeg atempo)",
+        "transcriptChanged": false
+      }
+    ],
+    "probe": {
+      "durationSeconds": 7.789291666666666,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11697644090690756,
+      "peak": 0.779571533203125,
+      "bytes": 373964,
+      "sha256": "33b94a475b20f20941f6fa83064cfcca4d71d71b7f7fa34ea6eb83bced902f6f"
+    },
+    "processedSha256": "33b94a475b20f20941f6fa83064cfcca4d71d71b7f7fa34ea6eb83bced902f6f"
+  },
+  "script": {
+    "source": "budgetly-calculator-reel/assets/audio/badr-audition-script.txt",
+    "line": 1,
+    "original": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "submitted": "وَاش كَتَبِيع بْزَاف، وَلَكِن بَاقِي مَا عَارْفَش شْحَال كِيبْقَى لِيك فَالْأَخِير؟",
+    "pronunciationMarksOnly": true
+  },
+  "checks": {
+    "pronunciationMarksPreserveScript": true,
+    "referenceCaptionMatchesTranscriptAfterTagRemoval": true
+  },
+  "fatal": "AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')",
+  "technicalQaCompleted": false
+}
