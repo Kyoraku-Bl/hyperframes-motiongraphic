@@ -1,4 +1,4 @@
-name: Arena Budgetly Local Darija Voiceover
+name: Arena Budgetly SILMA Darija Audition
 
 on:
   push:
@@ -6,26 +6,27 @@ on:
       - arena/0189984c-hyperframes-motiongraphic
     paths:
       - .github/workflows/arena-budgetly-darija-local.yml
-      - scripts/arena_budgetly_darija_tts.py
-      - scripts/arena_budgetly_darija_mix.py
-      - scripts/arena_budgetly_darija_verify.py
+      - scripts/arena_budgetly_silma_audition.py
       - budgetly-calculator-reel/assets/audio/badr-audition-script.txt
-      - budgetly-calculator-reel/assets/audio/timings.json
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: arena-budgetly-darija-local
+  group: arena-budgetly-silma-audition
   cancel-in-progress: false
 
 jobs:
-  darija:
+  audition:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 35
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      PYTHONUNBUFFERED: '1'
     steps:
-      - name: Check out narration inputs
+      - name: Check out audition inputs
         uses: actions/checkout@v4
         with:
           ref: arena/0189984c-hyperframes-motiongraphic
@@ -36,54 +37,38 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install local CPU synthesis and ASR tools
+      - name: Install hosted-audition and independent ASR tools
         run: |
-          python -m pip install --upgrade pip setuptools wheel cmake
-          python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install outetts==0.3.3 llama-cpp-python==0.3.16 faster-whisper transformers==4.46.3 numpy==1.26.4
+          python -m pip install --upgrade pip setuptools wheel
+          python -m pip install \
+            gradio_client==2.7.2 \
+            huggingface_hub==1.16.4 \
+            faster-whisper==1.2.1 \
+            soundfile==0.13.1 \
+            numpy==1.26.4
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          mkdir -p .darija-runner
-          cp scripts/arena_budgetly_darija_*.py .darija-runner/
-          cp budgetly-calculator-reel/assets/audio/badr-audition-script.txt .darija-runner/script.txt
-          cp budgetly-calculator-reel/assets/audio/timings.json .darija-runner/timings.json
 
-      - name: Generate ten male Darija lines locally
-        working-directory: .darija-runner
-        run: python arena_budgetly_darija_tts.py
+      - name: Run one anonymous synthetic-reference audition
+        run: python scripts/arena_budgetly_silma_audition.py
 
-      - name: Fit and mix the 52-second narration
-        working-directory: .darija-runner
-        run: python arena_budgetly_darija_mix.py
-
-      - name: Verify signal and transcribe generated speech
-        working-directory: .darija-runner
-        run: python arena_budgetly_darija_verify.py
-
-      - name: Remove intermediate fitted clips before publication
-        if: always()
-        working-directory: .darija-runner
-        run: rm -f darija-output/*-trimmed.wav darija-output/*-fitted.wav
-
-      - name: Publish narration and QA through Git
+      - name: Publish only the unapproved candidate and QA through Git
         if: always()
         run: |
-          if [ -d .darija-runner/darija-output ]; then
-            rm -rf darija-output
-            cp -r .darija-runner/darija-output darija-output
+          if [ -d darija-audition-output ] && [ -n "$(find darija-audition-output -type f -print -quit)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add darija-output
+            git add darija-audition-output
             if ! git diff --cached --quiet; then
-              git commit -m "[skip ci] chore: publish temporary local Darija narration"
+              git commit -m "[skip ci] chore: publish unapproved SILMA Darija audition"
               git push origin HEAD:arena/0189984c-hyperframes-motiongraphic
             fi
           fi
 
-      - name: Upload narration diagnostics
+      - name: Upload audition diagnostics
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: budgetly-darija-local-output
-          path: .darija-runner/darija-output/
+          name: budgetly-silma-darija-audition
+          path: darija-audition-output/
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 7
