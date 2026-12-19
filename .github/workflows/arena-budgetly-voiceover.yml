@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: arena-budgetly-voiceover
@@ -47,7 +47,22 @@ jobs:
         working-directory: .voice-runner
         run: node voiceover.mjs
 
-      - name: Publish voiceover diagnostics and audio
+      - name: Publish voiceover diagnostics and audio through Git
+        if: always()
+        run: |
+          if [ -d .voice-runner/voiceover-output ]; then
+            rm -rf voiceover-public-output
+            cp -r .voice-runner/voiceover-output voiceover-public-output
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add voiceover-public-output
+            if ! git diff --cached --quiet; then
+              git commit -m "[skip ci] chore: publish temporary public TTS diagnostics"
+              git push origin HEAD:arena/0189984c-hyperframes-motiongraphic
+            fi
+          fi
+
+      - name: Upload voiceover diagnostics and audio
         if: always()
         uses: actions/upload-artifact@v4
         with:
