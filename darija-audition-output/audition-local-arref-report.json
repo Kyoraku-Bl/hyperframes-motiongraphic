@@ -1,0 +1,180 @@
+{
+  "variant": "pinned local CPU; synthetic Arabic male reference; original unvocalized Darija script",
+  "purpose": "One-line technical audition only; not inserted into the reel and not approved for publication.",
+  "createdAt": "2026-12-19T15:59:42Z",
+  "approval": "pending-human-Moroccan-listening",
+  "anonymousLocalInference": true,
+  "source": {
+    "repository": "https://github.com/SILMA-AI/silma-tts",
+    "revision": "409fb713514bad72613993258012aecc3ae67785",
+    "codeLicense": "MIT",
+    "verifiedRevision": "409fb713514bad72613993258012aecc3ae67785"
+  },
+  "synthesisModel": {
+    "id": "silma-ai/silma-tts",
+    "revision": "226dd7a65cadf51f9a6dbe3953fc89003b3844d5",
+    "weightsLicense": "Apache-2.0",
+    "advertisedLanguages": [
+      "ar",
+      "en"
+    ],
+    "darijaSupportClaimed": false,
+    "expectedModelSha256": "f43256d0b78b8803c638aed0875da5a4b372b4a784690a0156e5baff14f7336c",
+    "files": {
+      "model.pt": {
+        "sha256": "f43256d0b78b8803c638aed0875da5a4b372b4a784690a0156e5baff14f7336c",
+        "verified": true
+      },
+      "vocab.txt": {
+        "sha256": "5c2ffc48802a52bbdf715dacf1d6519d3fee96e391aef690261963a692b8e661"
+      },
+      "config.yaml": {
+        "sha256": "6c748bacc3ee115d4e61453775fde0c2f12f2828bcc409c5dbbbae4a7f88bc1a"
+      }
+    }
+  },
+  "vocoder": {
+    "id": "charactr/vocos-mel-24khz",
+    "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+    "license": "MIT",
+    "expectedModelSha256": "97ec976ad1fd67a33ab2682d29c0ac7df85234fae875aefcc5fb215681a91b2a",
+    "files": {
+      "config.yaml": {
+        "sha256": "da9033922f969a47f0c160010226919e59f27761fd5066f3828d46de6650b0fc"
+      },
+      "pytorch_model.bin": {
+        "sha256": "97ec976ad1fd67a33ab2682d29c0ac7df85234fae875aefcc5fb215681a91b2a",
+        "verified": true
+      }
+    }
+  },
+  "reference": {
+    "modelId": "audarai/Audar-TTS-V1-Flash",
+    "revision": "addf2d80538edab4de2103843678825bc11ddce1",
+    "file": "samples/demo_male_1_ar.wav",
+    "expectedSha256": "5b5178a399f3106d4fca48f2090546631bf4d96b6babfe56914c08f141d84164",
+    "voice": "demo_male_1",
+    "gender": "male",
+    "synthetic": true,
+    "realPersonCloningConsentRequired": false,
+    "license": "AudarAI Open License v1.0; gallery voices explicitly free to use",
+    "licenseUrl": "https://www.audarai.com/license/audarai-open-license-v1.0/",
+    "captionSource": "https://huggingface.co/audarai/Audar-TTS-V1-Flash/blob/addf2d80538edab4de2103843678825bc11ddce1/README.md#voice-gallery",
+    "publishedCaption": "لا يمكنني الانتظار لأخبرك — [excited] لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، [laughs] وصدّقني، إنه أجمل شعورٍ على الإطلاق!",
+    "spokenTranscript": "لا يمكنني الانتظار لأخبرك — لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، وصدّقني، إنه أجمل شعورٍ على الإطلاق!",
+    "transcriptNote": "Removed only inline expression control tags; the model card says tags are highlighted, not spoken. No words are cut or reordered.",
+    "removedControlTags": [
+      "[excited]",
+      "[laughs]"
+    ],
+    "sha256Verified": true,
+    "sourceProbe": {
+      "durationSeconds": 10.34,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11717338930534026,
+      "peak": 0.911102294921875,
+      "nonFiniteSamples": 0,
+      "fullScaleSamples": 0,
+      "bytes": 496364,
+      "sha256": "5b5178a399f3106d4fca48f2090546631bf4d96b6babfe56914c08f141d84164"
+    },
+    "processing": [
+      {
+        "operation": "trim-only-edge-silence",
+        "thresholdRelativeDb": -50,
+        "startSeconds": 0.0,
+        "endSeconds": 10.34,
+        "leadingPadSeconds": 0.05,
+        "trailingPadSeconds": 0.08,
+        "internalCuts": 0
+      },
+      {
+        "operation": "uniform-tempo-whole-file",
+        "atempo": 1.3256410256410256,
+        "targetDurationSeconds": 7.8,
+        "internalCuts": 0,
+        "pitchShift": "none (FFmpeg atempo)",
+        "transcriptChanged": false
+      }
+    ],
+    "probe": {
+      "durationSeconds": 7.789291666666666,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11697644090690756,
+      "peak": 0.779571533203125,
+      "nonFiniteSamples": 0,
+      "fullScaleSamples": 0,
+      "bytes": 373964,
+      "sha256": "33b94a475b20f20941f6fa83064cfcca4d71d71b7f7fa34ea6eb83bced902f6f"
+    },
+    "processedSha256": "33b94a475b20f20941f6fa83064cfcca4d71d71b7f7fa34ea6eb83bced902f6f"
+  },
+  "script": {
+    "source": "budgetly-calculator-reel/assets/audio/badr-audition-script.txt",
+    "line": 1,
+    "original": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "submitted": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "addedTashkeel": false,
+    "automaticNormalization": false,
+    "automaticDiacritization": false
+  },
+  "checks": {
+    "referenceCaptionMatchesTranscriptAfterTagRemoval": true,
+    "optionalHeavyPathsDisabled": [
+      "automatic reference transcription",
+      "Transformers ASR pipeline",
+      "NeMo normalizer",
+      "NeMo text normalization",
+      "CATT diacritization"
+    ],
+    "localInferenceCompleted": true,
+    "nonSilentAudio": true,
+    "finiteSamples": true,
+    "signalWarnings": [],
+    "silenceAnalysis": "[aist#0:0/pcm_s16le @ 0x55e0761d9500] Guessed Channel Layout: mono\nInput #0, wav, from '/home/runner/work/hyperframes-motiongraphic/hyperframes-motiongraphic/darija-audition-output/silma-darija-line-01-local-arref.wav':\n  Duration: 00:00:04.28, bitrate: 384 kb/s\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, mono, s16, 384 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))\nPress [q] to stop, [?] for help\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf62.3.100\n  Stream #0:0: Audio: pcm_s16le, 24000 Hz, mono, s16, 384 kb/s\n    Metadata:\n      encoder         : Lavc62.11.100 pcm_s16le\n[out#0/null @ 0x55e0761e58c0] video:0KiB audio:201KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:04.27 bitrate=N/A speed=4.12e+03x elapsed=0:00:00.00    \n"
+  },
+  "inference": {
+    "device": "cpu",
+    "torchVersion": "2.6.0+cpu",
+    "seed": 42,
+    "nfeStep": 16,
+    "cfgStrength": 2.0,
+    "speed": 1.0,
+    "useEma": false,
+    "forceTashkeel": false,
+    "normalizeNumbers": false,
+    "submittedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "preprocessedReferenceText": "لا يمكنني الانتظار لأخبرك — لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، وصدّقني، إنه أجمل شعورٍ على الإطلاق!. ",
+    "preprocessedReferenceProbe": {
+      "durationSeconds": 8.738916666666666,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11043783338106443,
+      "peak": 0.779571533203125,
+      "nonFiniteSamples": 0,
+      "fullScaleSamples": 0,
+      "bytes": 419512,
+      "sha256": "208e4ce77e3ad5cca83599cef783a2b593861ae13588cd7411be795795dd2bc6"
+    },
+    "preprocessedReferenceNote": "SILMA adds one second of trailing silence after its duration check; the prepared input itself was not clipped and automatic transcription remained disabled.",
+    "modelEvalModeAfterSampling": true
+  },
+  "candidate": {
+    "file": "silma-darija-line-01-local-arref.wav",
+    "probe": {
+      "durationSeconds": 4.2781666666666665,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11896523841523278,
+      "peak": 0.735931396484375,
+      "nonFiniteSamples": 0,
+      "fullScaleSamples": 0,
+      "bytes": 205396,
+      "sha256": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8"
+    }
+  },
+  "fatal": "JSONDecodeError('Extra data: line 13 column 1 (char 263)')",
+  "technicalQaCompleted": false
+}
