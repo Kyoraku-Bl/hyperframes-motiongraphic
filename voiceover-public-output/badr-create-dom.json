@@ -1,0 +1,108 @@
+{
+  "url": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0",
+  "title": "Sign in | JSON2Video",
+  "bodyText": "Login or sign up\n\nThis works for you, even if you don't have an account yet.\n\nEnter with Google\nEnter with LinkedIn\nEnter with GitHub\nEnter with Microsoft\nEnter with email\nLogin with API Key\nEmail addressAPI Key\n\nBy proceeding, you agree to the Terms and Conditions and Privacy Policy",
+  "textareas": [
+    {
+      "index": 0,
+      "id": "g-recaptcha-response-100000",
+      "name": "g-recaptcha-response",
+      "placeholder": "",
+      "visible": false,
+      "valueLength": 0
+    }
+  ],
+  "inputs": [
+    {
+      "index": 0,
+      "type": "email",
+      "id": "email",
+      "name": "email",
+      "placeholder": "",
+      "visible": true
+    },
+    {
+      "index": 1,
+      "type": "password",
+      "id": "apiKey",
+      "name": "apiKey",
+      "placeholder": "",
+      "visible": true
+    }
+  ],
+  "selects": [],
+  "buttons": [
+    {
+      "index": 0,
+      "id": "",
+      "text": "Enter with Google",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 1,
+      "id": "",
+      "text": "Enter with LinkedIn",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 2,
+      "id": "",
+      "text": "Enter with GitHub",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 3,
+      "id": "",
+      "text": "Enter with Microsoft",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 4,
+      "id": "",
+      "text": "Enter with email",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 5,
+      "id": "",
+      "text": "Login with API Key",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 6,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 7,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 8,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 9,
+      "id": "",
+      "text": "",
+      "disabled": true,
+      "visible": true
+    }
+  ],
+  "links": [],
+  "audio": []
+}

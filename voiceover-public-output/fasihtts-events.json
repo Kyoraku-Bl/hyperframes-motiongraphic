@@ -1,0 +1,394 @@
+[
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "url": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/react-5ObV2_Bg.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/radix-Dcta2ihN.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/css; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/index-BTlqhVkK.css",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/query-C_wSx3b0.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/supabase-DlJWjgE_.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/index-CYvfZMGy.js",
+    "audio": false
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config"
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/transcription-limits-zIRWUOAf.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/transcription-VHmZwtHC.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/OwnerTranscribePage-DCjGj-Aw.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/textarea-Crz849HD.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/guestDownloadGate-CbbMWB24.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/select-J0UJLItQ.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/radio-group-DnKdcQ5U.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=UTF-8",
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-16631594548",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/NotFound-fovVnz7w.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/GeneratePage-ldZZc6l2.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/_vercel/insights/script.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "image/svg+xml",
+    "url": "https://www.fasihtts.com/logo.svg",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=utf-8",
+    "url": "https://www.fasihtts.com/assets/module-BZm8XZIr.js",
+    "audio": false
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config"
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://www.google.com/rmkt/collect/16631594548/?random=1797693519783&cv=11&fst=1797693519783&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Speech%20Generator%20%7C%20FasihTTS&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1202794060.1797693520&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5"
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=1202794060.1797693520&dt=Arabic%20Text%20to%20Speech%20Generator%20%7C%20FasihTTS&tid=AW-16631594548&en=page_view&dl=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&scrsrc=www.googletagmanager.com&rnd=1641910451.1797693520&navt=n&npa=0&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&tft=1797693519805&tfd=350&tids=AW-16631594548&fmt=8"
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1202794060.1797693520&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&fmt=8"
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript",
+    "url": "https://us-assets.i.posthog.com/array/phc_z3BDd4CPqkc7u8tr9z2pXPukp4B32k3eCJeUFvY4GekM/config.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 302,
+    "contentType": "",
+    "url": "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/json",
+    "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript; charset=UTF-8",
+    "url": "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+    "audio": false
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://us.i.posthog.com/flags/?v=2&only_evaluate_survey_feature_flags=true"
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript",
+    "url": "https://us-assets.i.posthog.com/static/1.434.18/surveys.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "",
+    "url": "https://www.google.com/rmkt/collect/16631594548/?random=1797693519783&cv=11&fst=1797693519783&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Speech%20Generator%20%7C%20Fasi",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "",
+    "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=1202794060.1797693520&dt=Arabic%20Text%20to%20Speech%20Generator%20%7C%20FasihTTS&tid=AW-16631594548&en=page_view&dl=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&scrsrc=www.googletagmanager.com&rnd=1641910451.1797693520&navt=n&npa=0&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~12504",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/json",
+    "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/javascript",
+    "url": "https://us-assets.i.posthog.com/static/1.434.18/posthog-recorder.js",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/javascript; charset=UTF-8",
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16631594548/?random=1797693519783&cv=11&fst=1797693519783&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Sp",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 204,
+    "contentType": "",
+    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1202794060.1797693520&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&fmt=8",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/n6amt/0x4AAAAAAD0x3VdXHEzvULXf/auto/fbE/new/normal?lang=en",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/json",
+    "url": "https://www.fasihtts.com/api/local-currency",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/json",
+    "url": "https://us.i.posthog.com/api/surveys/?token=phc_z3BDd4CPqkc7u8tr9z2pXPukp4B32k3eCJeUFvY4GekM&_=1797693519848",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "application/json",
+    "url": "https://us.i.posthog.com/flags/?v=2&only_evaluate_survey_feature_flags=true",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "image/gif",
+    "url": "https://www.google.com/pagead/1p-user-list/16631594548/?random=1797693519783&cv=11&fst=1797692400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Speech%20Generator%20%7C",
+    "audio": false
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g"
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/javascript",
+    "url": "blob:https://challenges.cloudflare.com/03846ae5-e559-437c-b337-792c35f70736",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 401,
+    "contentType": "text/plain; charset=utf-8",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6c761930b828b1a/1797693520180/332075276b01ff175403945a2c5cbaf939d2e1b96125051b22905f83517cc490/CkUT7S7Y1DYfowYSjO_OJg_-AWM61XcDN1Nd2n3eacgCCk_AWv-lAcetTrTr3fKRbM81lYBpMzfow-gOfyegoAuR--zFhT6TpGHJ9GxPecnFoihXM22q3b8sxzuOifGd9uZO9CXzqaGKUKZltHNY7B-HSm_xoo9HwdVot5Cy3p0oLmwYxGg7guB7OyMlJmbo9OcMO1YkGsL0_hammcY5oWMiRxPUfLzUf6oF-SmbkioCi4a2EBPOsOqz-ZyddjWQ_HOHaTpLnOxutP-nxYPxqyiBGhZSZFzMci2CjR7_lOg5lq1xKjlwDLIPRJPa0wpZXWbB_qLutGl9Ugu",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/javascript",
+    "url": "blob:https://challenges.cloudflare.com/03846ae5-e559-437c-b337-792c35f70736",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/javascript",
+    "url": "blob:https://challenges.cloudflare.com/03846ae5-e559-437c-b337-792c35f70736",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "image/png",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a6c761930b828b1a/1797693520183/Cr_8VeGrf4A1-ixS8OW2gcbCJDvNcTcJUZfh-fJF0wDFezwY30MEb8eSqoFtjRwwn0339-KqVcHVezJXkBz5z40BgbwCq2-w-gXvaSsyHUj_v97RBMZnW7G1ssLYm7Gn7q8NsHqIF9blenP5kje90ky2p5DtQsRdhGKbCcE7rhznty7pkAVkQ2qeaFJTYuQ7hU7N7m8DjJEtUdzcRN8uqh8RMnh6eRpJaRrIOLiEKbyLBg6VppMjrB2dF7jkIAoStUCkif1j-faWSWXzuyP36Fv6EEwGb1i4qfB82cVM9ZQ0DZi3H3WDHFsFgcm72uAvw6FzePODY926Po4OSgbe-pfjr1eL8WCuowWSDOeTRULplCmBDpsWMJhQTA86zSnLgsO1oR4SclFjqTAh7",
+    "audio": false
+  },
+  {
+    "type": "post",
+    "phase": "before",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g"
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/plain; charset=UTF-8",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g",
+    "audio": false
+  },
+  {
+    "type": "response",
+    "phase": "before",
+    "status": 200,
+    "contentType": "text/javascript",
+    "url": "blob:https://challenges.cloudflare.com/5516f2b9-9c8c-4a2f-8c23-46fc45337b2c",
+    "audio": false
+  }
+]

@@ -1,0 +1,439 @@
+{
+  "url": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/",
+  "title": "Badr - Warm Moroccan Darija Narrator: Arabic male AI voice | ElevenLabs",
+  "bodyText": "Video automation Video API Convert JSON to video Text-to-speech voices\nJSON2Video\nDocs\nLearn\nTemplates\nEditor\nPricing\nAffiliates\nLogin / Sign up\nAI Voices\nRanking\nBy language\nElevenLabs\nAzure\nSearch\nVoice Studio\nAI Voices\n›\nArabic voices\n›\nBadr\nELEVENLABS VOICE\nBadr\nWarm Moroccan Darija Narrator\nArabic · Moroccan\nMale\nMiddle aged\nNarration\n\nNative Moroccan Darija Men voice. Warm, calm, and clear narration for stories, explainers, e-learning, and audiobooks. Natural Darija with French code-switching (Moroccan style). Also good for Moroccan Arabic ads and educational content.\n\nVoiceovers free to try · no credit card\nTone: Calm\nSample by ElevenLabs\nCreate a voiceover with Badr's voice\nCreate voiceover — free\nFree account, no credit card. Up to 60 seconds on the free plan.\n#50\nof 522 Arabic voices\n50.9M\ncharacters generated last year\n14k\nElevenLabs users added it\n1\nverified languages\nSimilar voices\n\nArabic male voices with a close tone.\n\nYahya\nDeep, Warm and Expressive\nArabic · Modern standard\nMale\nMiddle aged\n#26 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nHaytham\nDramatic and Narrative\nArabic · Egyptian\nMale\nMiddle aged\n#22 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nAbdullah\nSaudi Arabic Narrator\nArabic · Saudi\nMale\nMiddle aged\n#61 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nKhalifa Emirati\nAuthentic Emirati male voice fluent in both Arabic and English. Rich, confident…\nArabic · Gulf\nMale\nMiddle aged\n#92 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nAhmed\nArabic Documentary & Audiobook\nArabic · Modern standard\nMale\nMiddle aged\n#153 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nFahad\nWarm Arabic & English Narrator\nArabic · Modern standard\nMale\nMiddle aged\n#149 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nRawi\nCalm & Clear Fusha Narrator\nArabic · Modern standard\nMale\nMiddle aged\n#67 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nMarco Nady\nConfident and Calm\nArabic · Egyptian\nMale\nMiddle aged\n#200 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nMake your voiceover with Badr\n\nType your script and get the voiceover in about a minute. Free account, no credit card.\n\nCreate voiceover — free\nAbout Badr\n\nNative Moroccan Darija Men voice. Warm, calm, and clear narration for stories, explainers, e-learning, and audiobooks. Natural Darija with French code-switching (Moroccan style). Also good for Moroccan Arabic ads and educational content.\n\nBadr is the #50 most used Arabic voice in the ElevenLabs library, out of 522. People generated 50.9M characters with it in the last year, and 14k ElevenLabs users added it to their voices. It was published in November 2026.\n\nBest for: narration.\n\nProvider\nElevenLabs\nLanguage\nArabic · Moroccan\nGender\nMale\nAge\nMiddle aged\nTone\nCalm\nPublished\nNov 2026\nModels\nMultilingual v2, Flash, v3 (paid)\nVoice ID\npNCAEmZFNur1TpjR9TC0Copy\nQuestions about Badr\nCan I make a voiceover with Badr for free?\n\nYou can try it with a free JSON2Video account, no credit card: free voiceovers are up to 60 seconds. Paid plans remove the limit.\n\nCan I use my Badr voiceovers on YouTube or in ads?\nWhich languages can Badr speak?\nFor developers: use Badr with the API\nBrowse more voices\nArabic AI voices\n280 voices from ElevenLabs and Azure\nMale Arabic voices\nSorted by popularity\nArabic voices for narration\nPicked by use\nAll ElevenLabs voices\nThe full list, most popular first\nSearch all voices\nBy name, accent or tone\nJSON2Video\n\nYour video editing API\nCreate engaging videos from simple JSON snippets.\n\nDOCUMENTATION\nVideo Editing API specification\nTutorial\nTemplates\nExamples\nLEARN\nVideo automation\nVideo API\nVideos with Claude\nAI video model prices\nConvert JSON to video\nNews video summary\nCOMPARE\nvs Creatomate\nvs Shotstack\nvs Remotion\nvs Bannerbear\nCapCut API alternative\nCONTACT\nDrop us a message\nEndCredits.pro\nAcribi.com\nLEGAL\nLegal home page\nAPI Terms of use\nPrivacy Policy\nCookie Policy\nCookie preferences\n\n© JSON2Video - The video editing API - 2026 - All rights reserved",
+  "textareas": [
+    {
+      "index": 0,
+      "id": "av-try-text",
+      "name": "",
+      "placeholder": "",
+      "visible": true,
+      "valueLength": 104
+    }
+  ],
+  "inputs": [
+    {
+      "index": 0,
+      "type": "checkbox",
+      "id": "menu-check",
+      "name": "",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "index": 1,
+      "type": "search",
+      "id": "",
+      "name": "q",
+      "placeholder": "Search voices…",
+      "visible": true
+    }
+  ],
+  "selects": [],
+  "buttons": [
+    {
+      "index": 0,
+      "id": "",
+      "text": "Login / Sign up",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 1,
+      "id": "",
+      "text": "Login / Sign up",
+      "disabled": false,
+      "visible": false
+    },
+    {
+      "index": 2,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 3,
+      "id": "",
+      "text": "Create voiceover — free",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 4,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 5,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 6,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 7,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 8,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 9,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 10,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 11,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 12,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 13,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 14,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 15,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 16,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 17,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 18,
+      "id": "",
+      "text": "",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 19,
+      "id": "",
+      "text": "ID",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 20,
+      "id": "",
+      "text": "Copy",
+      "disabled": false,
+      "visible": true
+    }
+  ],
+  "links": [
+    {
+      "index": 3,
+      "text": "Text-to-speech voices",
+      "href": "https://json2video.com/ai-voices/",
+      "visible": true
+    },
+    {
+      "index": 11,
+      "text": "Login / Sign up",
+      "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=header&utm_content=login_button",
+      "visible": true
+    },
+    {
+      "index": 20,
+      "text": "Login / Sign up",
+      "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=header_mobile&utm_content=login_button",
+      "visible": false
+    },
+    {
+      "index": 21,
+      "text": "AI Voices",
+      "href": "https://json2video.com/ai-voices/",
+      "visible": true
+    },
+    {
+      "index": 22,
+      "text": "Ranking",
+      "href": "https://json2video.com/ai-voices/ranking/",
+      "visible": true
+    },
+    {
+      "index": 23,
+      "text": "By language",
+      "href": "https://json2video.com/ai-voices/languages/",
+      "visible": true
+    },
+    {
+      "index": 24,
+      "text": "ElevenLabs",
+      "href": "https://json2video.com/ai-voices/elevenlabs/",
+      "visible": true
+    },
+    {
+      "index": 25,
+      "text": "Azure",
+      "href": "https://json2video.com/ai-voices/azure/",
+      "visible": true
+    },
+    {
+      "index": 26,
+      "text": "Search",
+      "href": "https://json2video.com/ai-voices/search/",
+      "visible": true
+    },
+    {
+      "index": 27,
+      "text": "Voice Studio",
+      "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2F",
+      "visible": true
+    },
+    {
+      "index": 28,
+      "text": "AI Voices",
+      "href": "https://json2video.com/ai-voices/",
+      "visible": true
+    },
+    {
+      "index": 29,
+      "text": "Arabic voices",
+      "href": "https://json2video.com/ai-voices/languages/arabic/",
+      "visible": true
+    },
+    {
+      "index": 30,
+      "text": "Arabic · Moroccan",
+      "href": "https://json2video.com/ai-voices/languages/arabic/",
+      "visible": true
+    },
+    {
+      "index": 31,
+      "text": "Male",
+      "href": "https://json2video.com/ai-voices/languages/arabic/?gender=male",
+      "visible": true
+    },
+    {
+      "index": 32,
+      "text": "Narration",
+      "href": "https://json2video.com/ai-voices/languages/arabic/?use=Narration",
+      "visible": true
+    },
+    {
+      "index": 33,
+      "text": "Yahya",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/QRq5hPRAKf5ZhSlTBH6r/",
+      "visible": true
+    },
+    {
+      "index": 34,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/QRq5hPRAKf5ZhSlTBH6r/",
+      "visible": true
+    },
+    {
+      "index": 35,
+      "text": "Haytham",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/wxweiHvoC2r2jFM7mS8b/",
+      "visible": true
+    },
+    {
+      "index": 36,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/wxweiHvoC2r2jFM7mS8b/",
+      "visible": true
+    },
+    {
+      "index": 37,
+      "text": "Abdullah",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/usjDi9nBY6UHvtKrL4ba/",
+      "visible": true
+    },
+    {
+      "index": 38,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/usjDi9nBY6UHvtKrL4ba/",
+      "visible": true
+    },
+    {
+      "index": 39,
+      "text": "Khalifa Emirati",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/pu898dCezKb5nwKM5RJV/",
+      "visible": true
+    },
+    {
+      "index": 40,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/pu898dCezKb5nwKM5RJV/",
+      "visible": true
+    },
+    {
+      "index": 41,
+      "text": "Ahmed",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/6cFz1T5FQxQS8Xk88qQi/",
+      "visible": true
+    },
+    {
+      "index": 42,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/6cFz1T5FQxQS8Xk88qQi/",
+      "visible": true
+    },
+    {
+      "index": 43,
+      "text": "Fahad",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/FOyke8LaC5kHLkRFE8oG/",
+      "visible": true
+    },
+    {
+      "index": 44,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/FOyke8LaC5kHLkRFE8oG/",
+      "visible": true
+    },
+    {
+      "index": 45,
+      "text": "Rawi",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/F2jHHIMyJTh1pdwoLzNQ/",
+      "visible": true
+    },
+    {
+      "index": 46,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/F2jHHIMyJTh1pdwoLzNQ/",
+      "visible": true
+    },
+    {
+      "index": 47,
+      "text": "Marco Nady",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/Ojb0nFbyzZn95u0i5a5p/",
+      "visible": true
+    },
+    {
+      "index": 48,
+      "text": "Listen & use →",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/Ojb0nFbyzZn95u0i5a5p/",
+      "visible": true
+    },
+    {
+      "index": 49,
+      "text": "Create voiceover — free",
+      "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0",
+      "visible": true
+    },
+    {
+      "index": 50,
+      "text": "",
+      "href": "https://json2video.com/docs/v2/reference/json-syntax/element/voice",
+      "visible": true
+    },
+    {
+      "index": 51,
+      "text": "Arabic AI voices\n280 voices from ElevenLabs and Azure",
+      "href": "https://json2video.com/ai-voices/languages/arabic/",
+      "visible": true
+    },
+    {
+      "index": 52,
+      "text": "Male Arabic voices\nSorted by popularity",
+      "href": "https://json2video.com/ai-voices/languages/arabic/?gender=male",
+      "visible": true
+    },
+    {
+      "index": 53,
+      "text": "Arabic voices for narration\nPicked by use",
+      "href": "https://json2video.com/ai-voices/languages/arabic/?use=Narration",
+      "visible": true
+    },
+    {
+      "index": 54,
+      "text": "All ElevenLabs voices\nThe full list, most popular first",
+      "href": "https://json2video.com/ai-voices/elevenlabs/",
+      "visible": true
+    },
+    {
+      "index": 55,
+      "text": "Search all voices\nBy name, accent or tone",
+      "href": "https://json2video.com/ai-voices/search/",
+      "visible": true
+    },
+    {
+      "index": 56,
+      "text": "JSON2Video",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/#",
+      "visible": true
+    },
+    {
+      "index": 81,
+      "text": "Cookie preferences",
+      "href": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/#",
+      "visible": true
+    }
+  ],
+  "audio": [
+    {
+      "index": 0,
+      "id": "",
+      "src": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8c87bc204e694542a1cedd5b437f5152/voices/pNCAEmZFNur1TpjR9TC0/8yp5K0uOimbXStiM1cjS.mp3",
+      "controls": true
+    },
+    {
+      "index": 1,
+      "id": "av-audio",
+      "src": "",
+      "controls": false
+    }
+  ]
+}

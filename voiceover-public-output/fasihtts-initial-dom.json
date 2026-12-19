@@ -1,0 +1,465 @@
+{
+  "url": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect",
+  "title": "Arabic Text to Speech Generator | FasihTTS",
+  "bodyText": "Skip to content\nFasihTTS\nHome\nStudio\nGenerate Speech\nTranscribe\nPricing\nSupported Dialects\nGuides\nEN / العربية\n— Language\nLogin\nCreate speech\n\nFasihTTS Studio\n\nCreate Arabic speech\n\nEnter text, choose a language or dialect and voice, then download the finished audio.\n\nTry a starter script:\nShop welcome\nProduct video\nCustomer welcome\nProjects and drafts\nArabic text to convert to speech\n0 characters\nLanguage or dialect\nMoroccan Darija\nVoice\nOmar\nInformative — narration, explainers\nHD\nSelected\nPreview\nLayla\nFirm — clear announcements\nHD\nPreview\nSami\nUpbeat — lively content\nHD\nPreview\nHala\nWarm — welcoming stories\nHD\nPreview\nShow all 24 voices\nVoice design · Paid option\nTone and delivery (optional)\nNatural\nConfident ad\nFriendly social\nCalm narration\nClear explainer\n\nEmotions and scenes\n\nNews\nStorytelling\nCall center\nHappy\nExcited\nSad\nAngry\nFearful\nWhisper\n\nKeep your chosen voice; use instructions for pace and expression. Try “Quietly reassuring, unhurried” or “Curious, lightly surprised.” Results vary. Each new take uses the normal allowance.\n\nFree custom samples\n5 of 5 samples\n2,000 characters left\nGenerate free sample · listen or download\n\n5 custom samples, up to 800 characters each and 2,000 in total every 30 days—no account or card. Listen or download MP3.\n\nFasihTTS\nفصيح للصوت العربي\n\nArabic speech generation with public FasihTTS voice IDs, regional dialect options, long-form workflows, and an official REST API.\n\ninfo@fasihtts.com\nPlatform\nGenerate Speech\nPricing\nVoice design · Beta\nFasihTTS for business\nAPI Documentation\nArabic speech API\nFree Arabic text to speech\nSupported Dialects\nSaudi voiceover\nGulf Arabic voiceover\nKuwaiti voiceover\nIraqi voiceover\nMoroccan Darija voiceover\nDarija voiceover for ads\nArabic voiceover for YouTube\nArabic voiceover for ads\nSaudi and Gulf ad voiceover\nVoix off en darija (français)\nEgyptian text to speech\nArabic AI voice generator\nDarija voiceover for TikTok\nIraqi text to speech\nArabic voice to writing\nDialect speech to text\nVoice note to text\nComparisons and alternatives\nArabic voice guides\nSupport\nContact\nAPI Support\nUsage & Billing\nCompany\nPrivacy & advertising choices\nTerms of Service\n\n© 2026 FasihTTS. All rights reserved.\n\nArabic-first speech tools for real products.",
+  "textareas": [
+    {
+      "index": 0,
+      "id": "tts-text",
+      "name": "",
+      "placeholder": "اكتب النص العربي هنا...",
+      "visible": true,
+      "valueLength": 0
+    }
+  ],
+  "inputs": [
+    {
+      "index": 0,
+      "type": "text",
+      "id": "",
+      "name": "",
+      "placeholder": "",
+      "value": "",
+      "visible": true
+    },
+    {
+      "index": 1,
+      "type": "file",
+      "id": "",
+      "name": "",
+      "placeholder": "",
+      "visible": true
+    },
+    {
+      "index": 2,
+      "type": "text",
+      "id": "tts-style-instruction",
+      "name": "",
+      "placeholder": "For example: warm and professional, with a calm pace",
+      "value": "",
+      "visible": true
+    },
+    {
+      "index": 3,
+      "type": "hidden",
+      "id": "cf-chl-widget-n6amt_response",
+      "name": "cf-turnstile-response",
+      "placeholder": "",
+      "visible": false
+    }
+  ],
+  "selects": [],
+  "buttons": [
+    {
+      "index": 0,
+      "id": "radix-:r1:",
+      "text": "EN / العربية\n— Language",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 1,
+      "id": "",
+      "text": "Open menu",
+      "disabled": false,
+      "visible": false
+    },
+    {
+      "index": 2,
+      "id": "",
+      "text": "Shop welcome",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 3,
+      "id": "",
+      "text": "Product video",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 4,
+      "id": "",
+      "text": "Customer welcome",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 5,
+      "id": "",
+      "text": "",
+      "disabled": true,
+      "visible": true
+    },
+    {
+      "index": 6,
+      "id": "",
+      "text": "",
+      "disabled": true,
+      "visible": true
+    },
+    {
+      "index": 7,
+      "id": "",
+      "text": "Moroccan Darija",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 8,
+      "id": "ar-ma-darija-male-2",
+      "text": "Omar\nInformative — narration, explainers\nHD\nSelected",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 9,
+      "id": "",
+      "text": "Preview",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 10,
+      "id": "ar-ma-darija-female-2",
+      "text": "Layla\nFirm — clear announcements\nHD",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 11,
+      "id": "",
+      "text": "Preview",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 12,
+      "id": "ar-ma-sami-male-2",
+      "text": "Sami\nUpbeat — lively content\nHD",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 13,
+      "id": "",
+      "text": "Preview",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 14,
+      "id": "ar-ma-hala-female-2",
+      "text": "Hala\nWarm — welcoming stories\nHD",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 15,
+      "id": "",
+      "text": "Preview",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 16,
+      "id": "",
+      "text": "Show all 24 voices",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 17,
+      "id": "",
+      "text": "Voice design · Paid option",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 18,
+      "id": "",
+      "text": "Natural",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 19,
+      "id": "",
+      "text": "Confident ad",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 20,
+      "id": "",
+      "text": "Friendly social",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 21,
+      "id": "",
+      "text": "Calm narration",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 22,
+      "id": "",
+      "text": "Clear explainer",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 23,
+      "id": "",
+      "text": "News",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 24,
+      "id": "",
+      "text": "Storytelling",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 25,
+      "id": "",
+      "text": "Call center",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 26,
+      "id": "",
+      "text": "Happy",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 27,
+      "id": "",
+      "text": "Excited",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 28,
+      "id": "",
+      "text": "Sad",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 29,
+      "id": "",
+      "text": "Angry",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 30,
+      "id": "",
+      "text": "Fearful",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 31,
+      "id": "",
+      "text": "Whisper",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 32,
+      "id": "",
+      "text": "Generate free sample · listen or download",
+      "disabled": true,
+      "visible": true
+    },
+    {
+      "index": 33,
+      "id": "",
+      "text": "Platform",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 34,
+      "id": "",
+      "text": "Support",
+      "disabled": false,
+      "visible": true
+    },
+    {
+      "index": 35,
+      "id": "",
+      "text": "Company",
+      "disabled": false,
+      "visible": true
+    }
+  ],
+  "links": [
+    {
+      "index": 0,
+      "text": "Skip to content",
+      "href": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect#main-content",
+      "visible": true
+    },
+    {
+      "index": 3,
+      "text": "Studio",
+      "href": "https://www.fasihtts.com/en/generate?tab=tts",
+      "visible": true
+    },
+    {
+      "index": 4,
+      "text": "Generate Speech",
+      "href": "https://www.fasihtts.com/en/generate",
+      "visible": true
+    },
+    {
+      "index": 9,
+      "text": "Login",
+      "href": "https://www.fasihtts.com/en/login",
+      "visible": true
+    },
+    {
+      "index": 10,
+      "text": "Create speech",
+      "href": "https://www.fasihtts.com/en/generate",
+      "visible": true
+    },
+    {
+      "index": 13,
+      "text": "Generate Speech",
+      "href": "https://www.fasihtts.com/en/generate",
+      "visible": true
+    },
+    {
+      "index": 15,
+      "text": "Voice design · Beta",
+      "href": "https://www.fasihtts.com/en/voice-design",
+      "visible": true
+    },
+    {
+      "index": 18,
+      "text": "Arabic speech API",
+      "href": "https://www.fasihtts.com/en/developers",
+      "visible": true
+    },
+    {
+      "index": 19,
+      "text": "Free Arabic text to speech",
+      "href": "https://www.fasihtts.com/en/text-to-speech",
+      "visible": true
+    },
+    {
+      "index": 21,
+      "text": "Saudi voiceover",
+      "href": "https://www.fasihtts.com/en/dialects/saudi-arabic-tts",
+      "visible": true
+    },
+    {
+      "index": 22,
+      "text": "Gulf Arabic voiceover",
+      "href": "https://www.fasihtts.com/en/dialects/gulf-arabic-tts",
+      "visible": true
+    },
+    {
+      "index": 23,
+      "text": "Kuwaiti voiceover",
+      "href": "https://www.fasihtts.com/en/dialects/kuwaiti-arabic-tts",
+      "visible": true
+    },
+    {
+      "index": 24,
+      "text": "Iraqi voiceover",
+      "href": "https://www.fasihtts.com/en/dialects/iraqi-arabic-tts",
+      "visible": true
+    },
+    {
+      "index": 25,
+      "text": "Moroccan Darija voiceover",
+      "href": "https://www.fasihtts.com/en/dialects/moroccan-darija-arabic-tts",
+      "visible": true
+    },
+    {
+      "index": 26,
+      "text": "Darija voiceover for ads",
+      "href": "https://www.fasihtts.com/en/voiceover/darija",
+      "visible": true
+    },
+    {
+      "index": 27,
+      "text": "Arabic voiceover for YouTube",
+      "href": "https://www.fasihtts.com/en/voiceover/youtube",
+      "visible": true
+    },
+    {
+      "index": 28,
+      "text": "Arabic voiceover for ads",
+      "href": "https://www.fasihtts.com/en/voiceover/ads",
+      "visible": true
+    },
+    {
+      "index": 29,
+      "text": "Saudi and Gulf ad voiceover",
+      "href": "https://www.fasihtts.com/en/voiceover/saudi-gulf-ads",
+      "visible": true
+    },
+    {
+      "index": 31,
+      "text": "Egyptian text to speech",
+      "href": "https://www.fasihtts.com/en/text-to-speech/egyptian",
+      "visible": true
+    },
+    {
+      "index": 32,
+      "text": "Arabic AI voice generator",
+      "href": "https://www.fasihtts.com/en/text-to-speech/voice-generator",
+      "visible": true
+    },
+    {
+      "index": 33,
+      "text": "Darija voiceover for TikTok",
+      "href": "https://www.fasihtts.com/en/text-to-speech/tiktok",
+      "visible": true
+    },
+    {
+      "index": 34,
+      "text": "Iraqi text to speech",
+      "href": "https://www.fasihtts.com/en/text-to-speech/iraqi",
+      "visible": true
+    },
+    {
+      "index": 35,
+      "text": "Arabic voice to writing",
+      "href": "https://www.fasihtts.com/en/speech-to-text/voice-to-writing",
+      "visible": true
+    },
+    {
+      "index": 36,
+      "text": "Dialect speech to text",
+      "href": "https://www.fasihtts.com/en/speech-to-text/dialects",
+      "visible": true
+    },
+    {
+      "index": 37,
+      "text": "Voice note to text",
+      "href": "https://www.fasihtts.com/en/speech-to-text/voice-notes",
+      "visible": true
+    },
+    {
+      "index": 39,
+      "text": "Arabic voice guides",
+      "href": "https://www.fasihtts.com/en/resources",
+      "visible": true
+    }
+  ],
+  "audio": []
+}

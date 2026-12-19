@@ -1,0 +1,2275 @@
+{
+  "createdAt": "2026-12-19T15:18:29.540Z",
+  "scriptCharacters": 514,
+  "routes": {
+    "badr": {
+      "events": [
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "url": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://json2video.com/style.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "url": "https://json2video.com/images/json2video-logo.svg",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://json2video.com/highlight/styles/a11y-light.min.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "font/woff2",
+          "url": "https://json2video.com/fonts/lato/lato-v25-latin-300.woff2",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://json2video.com/external/tailwind.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://json2video.com/external/cookieconsent.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/app.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/cookieconsent.umd.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/highlight/languages/php.min.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/highlight/languages/json.min.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/highlight/highlight.min.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/highlight/languages/javascript.min.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/j2v-journey.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/cookieconsent-config.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "font/woff2",
+          "url": "https://json2video.com/fonts/lato/lato-v25-latin-700.woff2",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/attribution.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "application/javascript; charset=UTF-8",
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Z0YPW0QY8X",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "sample",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za208zd882896091xf1&_p=1797693509819&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGAC&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~125040403~125040411&sid=1797693510&sct=1&seg=0&dl=https%3A%2F%2Fjson2video.com%2Fai-voices%2Felevenlabs%2Fvoices%2FpNCAEmZFNur1TpjR9TC0%2F&dt=Badr%20-%20Warm%20Moroccan%20Darija%20Narrator%3A%20Arabic%20male%20AI%20voice%20%7C%20ElevenLabs&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&ep.app_area=website&tfd=381"
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "application/javascript",
+          "url": "https://e.json2video.com/static/array.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 204,
+          "contentType": "text/plain",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za208zd882896091xf1&_p=1797693509819&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGAC&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~125040403~125040411&sid=1797693510&sct=1",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://e.json2video.com/array/phc_mwkuFtRkAdEbPTFAJUTWu8fmyGMW4TaGYSm7hin6JE5t/config",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "sample",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za200zd882896091xf1&_p=1797693509819&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGQC&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115938466~115938469~120213116~120385423~125040403~125040411&sid=1797693510&sct=1&seg=0&dl=https%3A%2F%2Fjson2video.com%2Fai-voices%2Felevenlabs%2Fvoices%2FpNCAEmZFNur1TpjR9TC0%2F&dt=Badr%20-%20Warm%20Moroccan%20Darija%20Narrator%3A%20Arabic%20male%20AI%20voice%20%7C%20ElevenLabs&en=ai_voices_view&_ee=1&ep.anonymize_ip=true&ep.app_area=website&ep.design=new&_et=4&tfd=5387"
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 204,
+          "contentType": "text/plain",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za200zd882896091xf1&_p=1797693509819&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGQC&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115938466~115938469~120213116~120385423~125040403~125040411&sid=1797693510&sct=1",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "url": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "application/javascript; charset=UTF-8",
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Z0YPW0QY8X",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://json2video.com/external/cookieconsent.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/cookieconsent.umd.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/cookieconsent-config.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/attribution.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/external/j2v-journey.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://json2video.com/login/static/css/main.3cdaa4ec.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://json2video.com/login/static/js/main.3d766db7.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css; charset=utf-8",
+          "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "sample",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za208zd882896091xf1&_p=1797693516769&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGQC&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124896445~124970091~125040403~125040411&sid=1797693510&sct=1&seg=1&dl=https%3A%2F%2Fjson2video.com%2Flogin%2F%3Futm_source%3Dwebsite%26utm_medium%3Dinternal_cta%26utm_campaign%3Dai_voices_gallery%26utm_content%3Duse_voices_free%26redirect%3D%252Fdashboard%252Fvoice-studio%252Fnew%252F%253Fvoice%253DpNCAEmZFNur1TpjR9TC0&dr=https%3A%2F%2Fjson2video.com%2Fai-voices%2Felevenlabs%2Fvoices%2FpNCAEmZFNur1TpjR9TC0%2F&dt=Sign%20in%20%7C%20JSON2Video&en=page_view&_ee=1&ep.anonymize_ip=true&ep.app_area=login&tfd=118"
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "application/javascript",
+          "url": "https://e.json2video.com/static/array.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 204,
+          "contentType": "text/plain",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za208zd882896091xf1&_p=1797693516769&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGQC&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124896445~124970091~125040403~1",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://e.json2video.com/array/phc_mwkuFtRkAdEbPTFAJUTWu8fmyGMW4TaGYSm7hin6JE5t/config",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "sample",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za200zd882896091xf1&_p=1797693516769&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AEAAAGQC&ae=a&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616986~115938465~115938468~120213116~120385422~124896445~124970091~125040403~125040411&sid=1797693510&sct=1&seg=1&dl=https%3A%2F%2Fjson2video.com%2Flogin%2F%3Futm_source%3Dwebsite%26utm_medium%3Dinternal_cta%26utm_campaign%3Dai_voices_gallery%26utm_content%3Duse_voices_free%26redirect%3D%252Fdashboard%252Fvoice-studio%252Fnew%252F%253Fvoice%253DpNCAEmZFNur1TpjR9TC0&dr=https%3A%2F%2Fjson2video.com%2Fai-voices%2Felevenlabs%2Fvoices%2FpNCAEmZFNur1TpjR9TC0%2F&dt=Sign%20in%20%7C%20JSON2Video&en=scroll&ep.anonymize_ip=true&ep.app_area=login&epn.percent_scrolled=90&tfd=229"
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "url": "https://json2video.com/login/images/logo.svg",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 204,
+          "contentType": "text/plain",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z0YPW0QY8X&gtm=45je6cg1v882896091za200zd882896091xf1&_p=1797693516769&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AEAAAGQC&ae=a&cid=772648686.1797693510&frm=0&pscdl=denied&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616986~115938465~115938468~120213116~120385422~124896445~124970091~125040",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "font/woff2",
+          "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "url": "https://www.google.com/recaptcha/api.js?render=6LciuFgdAAAAAB9eqGqcNMv3qAPU6fnFtubqrj5N",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LciuFgdAAAAAB9eqGqcNMv3qAPU6fnFtubqrj5N&co=aHR0cHM6Ly9qc29uMnZpZGVvLmNvbTo0NDM.&hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=pl3vgx9qysx",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/css",
+          "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/styles__ltr.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "image/png",
+          "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "font/woff2",
+          "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript; charset=utf-8",
+          "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "sample",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js",
+          "audio": false
+        }
+      ],
+      "steps": [
+        "create-destination:https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0"
+      ],
+      "httpStatus": 200,
+      "initial": {
+        "url": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/",
+        "title": "Badr - Warm Moroccan Darija Narrator: Arabic male AI voice | ElevenLabs",
+        "bodyText": "Video automation Video API Convert JSON to video Text-to-speech voices\nJSON2Video\nDocs\nLearn\nTemplates\nEditor\nPricing\nAffiliates\nLogin / Sign up\nAI Voices\nRanking\nBy language\nElevenLabs\nAzure\nSearch\nVoice Studio\nAI Voices\n›\nArabic voices\n›\nBadr\nELEVENLABS VOICE\nBadr\nWarm Moroccan Darija Narrator\nArabic · Moroccan\nMale\nMiddle aged\nNarration\n\nNative Moroccan Darija Men voice. Warm, calm, and clear narration for stories, explainers, e-learning, and audiobooks. Natural Darija with French code-switching (Moroccan style). Also good for Moroccan Arabic ads and educational content.\n\nVoiceovers free to try · no credit card\nTone: Calm\nSample by ElevenLabs\nCreate a voiceover with Badr's voice\nCreate voiceover — free\nFree account, no credit card. Up to 60 seconds on the free plan.\n#50\nof 522 Arabic voices\n50.9M\ncharacters generated last year\n14k\nElevenLabs users added it\n1\nverified languages\nSimilar voices\n\nArabic male voices with a close tone.\n\nYahya\nDeep, Warm and Expressive\nArabic · Modern standard\nMale\nMiddle aged\n#26 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nHaytham\nDramatic and Narrative\nArabic · Egyptian\nMale\nMiddle aged\n#22 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nAbdullah\nSaudi Arabic Narrator\nArabic · Saudi\nMale\nMiddle aged\n#61 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nKhalifa Emirati\nAuthentic Emirati male voice fluent in both Arabic and English. Rich, confident…\nArabic · Gulf\nMale\nMiddle aged\n#92 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nAhmed\nArabic Documentary & Audiobook\nArabic · Modern standard\nMale\nMiddle aged\n#153 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nFahad\nWarm Arabic & English Narrator\nArabic · Modern standard\nMale\nMiddle aged\n#149 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nRawi\nCalm & Clear Fusha Narrator\nArabic · Modern standard\nMale\nMiddle aged\n#67 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nMarco Nady\nConfident and Calm\nArabic · Egyptian\nMale\nMiddle aged\n#200 of 522 Arabic\nELEVENLABS\nID\nListen & use →\nMake your voiceover with Badr\n\nType your script and get the voiceover in about a minute. Free account, no credit card.\n\nCreate voiceover — free\nAbout Badr\n\nNative Moroccan Darija Men voice. Warm, calm, and clear narration for stories, explainers, e-learning, and audiobooks. Natural Darija with French code-switching (Moroccan style). Also good for Moroccan Arabic ads and educational content.\n\nBadr is the #50 most used Arabic voice in the ElevenLabs library, out of 522. People generated 50.9M characters with it in the last year, and 14k ElevenLabs users added it to their voices. It was published in November 2026.\n\nBest for: narration.\n\nProvider\nElevenLabs\nLanguage\nArabic · Moroccan\nGender\nMale\nAge\nMiddle aged\nTone\nCalm\nPublished\nNov 2026\nModels\nMultilingual v2, Flash, v3 (paid)\nVoice ID\npNCAEmZFNur1TpjR9TC0Copy\nQuestions about Badr\nCan I make a voiceover with Badr for free?\n\nYou can try it with a free JSON2Video account, no credit card: free voiceovers are up to 60 seconds. Paid plans remove the limit.\n\nCan I use my Badr voiceovers on YouTube or in ads?\nWhich languages can Badr speak?\nFor developers: use Badr with the API\nBrowse more voices\nArabic AI voices\n280 voices from ElevenLabs and Azure\nMale Arabic voices\nSorted by popularity\nArabic voices for narration\nPicked by use\nAll ElevenLabs voices\nThe full list, most popular first\nSearch all voices\nBy name, accent or tone\nJSON2Video\n\nYour video editing API\nCreate engaging videos from simple JSON snippets.\n\nDOCUMENTATION\nVideo Editing API specification\nTutorial\nTemplates\nExamples\nLEARN\nVideo automation\nVideo API\nVideos with Claude\nAI video model prices\nConvert JSON to video\nNews video summary\nCOMPARE\nvs Creatomate\nvs Shotstack\nvs Remotion\nvs Bannerbear\nCapCut API alternative\nCONTACT\nDrop us a message\nEndCredits.pro\nAcribi.com\nLEGAL\nLegal home page\nAPI Terms of use\nPrivacy Policy\nCookie Policy\nCookie preferences\n\n© JSON2Video - The video editing API - 2026 - All rights reserved",
+        "textareas": [
+          {
+            "index": 0,
+            "id": "av-try-text",
+            "name": "",
+            "placeholder": "",
+            "visible": true,
+            "valueLength": 104
+          }
+        ],
+        "inputs": [
+          {
+            "index": 0,
+            "type": "checkbox",
+            "id": "menu-check",
+            "name": "",
+            "placeholder": "",
+            "visible": false
+          },
+          {
+            "index": 1,
+            "type": "search",
+            "id": "",
+            "name": "q",
+            "placeholder": "Search voices…",
+            "visible": true
+          }
+        ],
+        "selects": [],
+        "buttons": [
+          {
+            "index": 0,
+            "id": "",
+            "text": "Login / Sign up",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "id": "",
+            "text": "Login / Sign up",
+            "disabled": false,
+            "visible": false
+          },
+          {
+            "index": 2,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 3,
+            "id": "",
+            "text": "Create voiceover — free",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 4,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 5,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 6,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 7,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 8,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 9,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 10,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 11,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 12,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 13,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 14,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 15,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 16,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 17,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 18,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 19,
+            "id": "",
+            "text": "ID",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 20,
+            "id": "",
+            "text": "Copy",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "links": [
+          {
+            "index": 3,
+            "text": "Text-to-speech voices",
+            "href": "https://json2video.com/ai-voices/",
+            "visible": true
+          },
+          {
+            "index": 11,
+            "text": "Login / Sign up",
+            "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=header&utm_content=login_button",
+            "visible": true
+          },
+          {
+            "index": 20,
+            "text": "Login / Sign up",
+            "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=header_mobile&utm_content=login_button",
+            "visible": false
+          },
+          {
+            "index": 21,
+            "text": "AI Voices",
+            "href": "https://json2video.com/ai-voices/",
+            "visible": true
+          },
+          {
+            "index": 22,
+            "text": "Ranking",
+            "href": "https://json2video.com/ai-voices/ranking/",
+            "visible": true
+          },
+          {
+            "index": 23,
+            "text": "By language",
+            "href": "https://json2video.com/ai-voices/languages/",
+            "visible": true
+          },
+          {
+            "index": 24,
+            "text": "ElevenLabs",
+            "href": "https://json2video.com/ai-voices/elevenlabs/",
+            "visible": true
+          },
+          {
+            "index": 25,
+            "text": "Azure",
+            "href": "https://json2video.com/ai-voices/azure/",
+            "visible": true
+          },
+          {
+            "index": 26,
+            "text": "Search",
+            "href": "https://json2video.com/ai-voices/search/",
+            "visible": true
+          },
+          {
+            "index": 27,
+            "text": "Voice Studio",
+            "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2F",
+            "visible": true
+          },
+          {
+            "index": 28,
+            "text": "AI Voices",
+            "href": "https://json2video.com/ai-voices/",
+            "visible": true
+          },
+          {
+            "index": 29,
+            "text": "Arabic voices",
+            "href": "https://json2video.com/ai-voices/languages/arabic/",
+            "visible": true
+          },
+          {
+            "index": 30,
+            "text": "Arabic · Moroccan",
+            "href": "https://json2video.com/ai-voices/languages/arabic/",
+            "visible": true
+          },
+          {
+            "index": 31,
+            "text": "Male",
+            "href": "https://json2video.com/ai-voices/languages/arabic/?gender=male",
+            "visible": true
+          },
+          {
+            "index": 32,
+            "text": "Narration",
+            "href": "https://json2video.com/ai-voices/languages/arabic/?use=Narration",
+            "visible": true
+          },
+          {
+            "index": 33,
+            "text": "Yahya",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/QRq5hPRAKf5ZhSlTBH6r/",
+            "visible": true
+          },
+          {
+            "index": 34,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/QRq5hPRAKf5ZhSlTBH6r/",
+            "visible": true
+          },
+          {
+            "index": 35,
+            "text": "Haytham",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/wxweiHvoC2r2jFM7mS8b/",
+            "visible": true
+          },
+          {
+            "index": 36,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/wxweiHvoC2r2jFM7mS8b/",
+            "visible": true
+          },
+          {
+            "index": 37,
+            "text": "Abdullah",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/usjDi9nBY6UHvtKrL4ba/",
+            "visible": true
+          },
+          {
+            "index": 38,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/usjDi9nBY6UHvtKrL4ba/",
+            "visible": true
+          },
+          {
+            "index": 39,
+            "text": "Khalifa Emirati",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/pu898dCezKb5nwKM5RJV/",
+            "visible": true
+          },
+          {
+            "index": 40,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/pu898dCezKb5nwKM5RJV/",
+            "visible": true
+          },
+          {
+            "index": 41,
+            "text": "Ahmed",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/6cFz1T5FQxQS8Xk88qQi/",
+            "visible": true
+          },
+          {
+            "index": 42,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/6cFz1T5FQxQS8Xk88qQi/",
+            "visible": true
+          },
+          {
+            "index": 43,
+            "text": "Fahad",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/FOyke8LaC5kHLkRFE8oG/",
+            "visible": true
+          },
+          {
+            "index": 44,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/FOyke8LaC5kHLkRFE8oG/",
+            "visible": true
+          },
+          {
+            "index": 45,
+            "text": "Rawi",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/F2jHHIMyJTh1pdwoLzNQ/",
+            "visible": true
+          },
+          {
+            "index": 46,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/F2jHHIMyJTh1pdwoLzNQ/",
+            "visible": true
+          },
+          {
+            "index": 47,
+            "text": "Marco Nady",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/Ojb0nFbyzZn95u0i5a5p/",
+            "visible": true
+          },
+          {
+            "index": 48,
+            "text": "Listen & use →",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/Ojb0nFbyzZn95u0i5a5p/",
+            "visible": true
+          },
+          {
+            "index": 49,
+            "text": "Create voiceover — free",
+            "href": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0",
+            "visible": true
+          },
+          {
+            "index": 50,
+            "text": "",
+            "href": "https://json2video.com/docs/v2/reference/json-syntax/element/voice",
+            "visible": true
+          },
+          {
+            "index": 51,
+            "text": "Arabic AI voices\n280 voices from ElevenLabs and Azure",
+            "href": "https://json2video.com/ai-voices/languages/arabic/",
+            "visible": true
+          },
+          {
+            "index": 52,
+            "text": "Male Arabic voices\nSorted by popularity",
+            "href": "https://json2video.com/ai-voices/languages/arabic/?gender=male",
+            "visible": true
+          },
+          {
+            "index": 53,
+            "text": "Arabic voices for narration\nPicked by use",
+            "href": "https://json2video.com/ai-voices/languages/arabic/?use=Narration",
+            "visible": true
+          },
+          {
+            "index": 54,
+            "text": "All ElevenLabs voices\nThe full list, most popular first",
+            "href": "https://json2video.com/ai-voices/elevenlabs/",
+            "visible": true
+          },
+          {
+            "index": 55,
+            "text": "Search all voices\nBy name, accent or tone",
+            "href": "https://json2video.com/ai-voices/search/",
+            "visible": true
+          },
+          {
+            "index": 56,
+            "text": "JSON2Video",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/#",
+            "visible": true
+          },
+          {
+            "index": 81,
+            "text": "Cookie preferences",
+            "href": "https://json2video.com/ai-voices/elevenlabs/voices/pNCAEmZFNur1TpjR9TC0/#",
+            "visible": true
+          }
+        ],
+        "audio": [
+          {
+            "index": 0,
+            "id": "",
+            "src": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8c87bc204e694542a1cedd5b437f5152/voices/pNCAEmZFNur1TpjR9TC0/8yp5K0uOimbXStiM1cjS.mp3",
+            "controls": true
+          },
+          {
+            "index": 1,
+            "id": "av-audio",
+            "src": "",
+            "controls": false
+          }
+        ]
+      },
+      "createHref": "/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0",
+      "createDestination": {
+        "url": "https://json2video.com/login/?utm_source=website&utm_medium=internal_cta&utm_campaign=ai_voices_gallery&utm_content=use_voices_free&redirect=%2Fdashboard%2Fvoice-studio%2Fnew%2F%3Fvoice%3DpNCAEmZFNur1TpjR9TC0",
+        "title": "Sign in | JSON2Video",
+        "bodyText": "Login or sign up\n\nThis works for you, even if you don't have an account yet.\n\nEnter with Google\nEnter with LinkedIn\nEnter with GitHub\nEnter with Microsoft\nEnter with email\nLogin with API Key\nEmail addressAPI Key\n\nBy proceeding, you agree to the Terms and Conditions and Privacy Policy",
+        "textareas": [
+          {
+            "index": 0,
+            "id": "g-recaptcha-response-100000",
+            "name": "g-recaptcha-response",
+            "placeholder": "",
+            "visible": false,
+            "valueLength": 0
+          }
+        ],
+        "inputs": [
+          {
+            "index": 0,
+            "type": "email",
+            "id": "email",
+            "name": "email",
+            "placeholder": "",
+            "visible": true
+          },
+          {
+            "index": 1,
+            "type": "password",
+            "id": "apiKey",
+            "name": "apiKey",
+            "placeholder": "",
+            "visible": true
+          }
+        ],
+        "selects": [],
+        "buttons": [
+          {
+            "index": 0,
+            "id": "",
+            "text": "Enter with Google",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "id": "",
+            "text": "Enter with LinkedIn",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 2,
+            "id": "",
+            "text": "Enter with GitHub",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 3,
+            "id": "",
+            "text": "Enter with Microsoft",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 4,
+            "id": "",
+            "text": "Enter with email",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 5,
+            "id": "",
+            "text": "Login with API Key",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 6,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 7,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 8,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 9,
+            "id": "",
+            "text": "",
+            "disabled": true,
+            "visible": true
+          }
+        ],
+        "links": [],
+        "audio": []
+      },
+      "accountRequired": true,
+      "files": [
+        "badr-sample-linked-0.mp3"
+      ]
+    },
+    "fasihtts": {
+      "events": [
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "url": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/react-5ObV2_Bg.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/radix-Dcta2ihN.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/css; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/index-BTlqhVkK.css",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/query-C_wSx3b0.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/supabase-DlJWjgE_.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/index-CYvfZMGy.js",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config"
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/transcription-limits-zIRWUOAf.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/transcription-VHmZwtHC.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/OwnerTranscribePage-DCjGj-Aw.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/textarea-Crz849HD.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/guestDownloadGate-CbbMWB24.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/select-J0UJLItQ.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/radio-group-DnKdcQ5U.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=UTF-8",
+          "url": "https://www.googletagmanager.com/gtag/js?id=AW-16631594548",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/NotFound-fovVnz7w.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/GeneratePage-ldZZc6l2.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/_vercel/insights/script.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "url": "https://www.fasihtts.com/logo.svg",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8",
+          "url": "https://www.fasihtts.com/assets/module-BZm8XZIr.js",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config"
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://www.google.com/rmkt/collect/16631594548/?random=1797693519783&cv=11&fst=1797693519783&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Speech%20Generator%20%7C%20FasihTTS&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1202794060.1797693520&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5"
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=1202794060.1797693520&dt=Arabic%20Text%20to%20Speech%20Generator%20%7C%20FasihTTS&tid=AW-16631594548&en=page_view&dl=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&scrsrc=www.googletagmanager.com&rnd=1641910451.1797693520&navt=n&npa=0&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&tft=1797693519805&tfd=350&tids=AW-16631594548&fmt=8"
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1202794060.1797693520&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&fmt=8"
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript",
+          "url": "https://us-assets.i.posthog.com/array/phc_z3BDd4CPqkc7u8tr9z2pXPukp4B32k3eCJeUFvY4GekM/config.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 302,
+          "contentType": "",
+          "url": "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript; charset=UTF-8",
+          "url": "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://us.i.posthog.com/flags/?v=2&only_evaluate_survey_feature_flags=true"
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript",
+          "url": "https://us-assets.i.posthog.com/static/1.434.18/surveys.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "",
+          "url": "https://www.google.com/rmkt/collect/16631594548/?random=1797693519783&cv=11&fst=1797693519783&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Speech%20Generator%20%7C%20Fasi",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "",
+          "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=1202794060.1797693520&dt=Arabic%20Text%20to%20Speech%20Generator%20%7C%20FasihTTS&tid=AW-16631594548&en=page_view&dl=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&scrsrc=www.googletagmanager.com&rnd=1641910451.1797693520&navt=n&npa=0&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~12504",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://xrwqtifhqycpxfjzfrip.supabase.co/functions/v1/get-public-config",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/javascript",
+          "url": "https://us-assets.i.posthog.com/static/1.434.18/posthog-recorder.js",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/javascript; charset=UTF-8",
+          "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16631594548/?random=1797693519783&cv=11&fst=1797693519783&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Sp",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 204,
+          "contentType": "",
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1202794060.1797693520&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&fmt=8",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/n6amt/0x4AAAAAAD0x3VdXHEzvULXf/auto/fbE/new/normal?lang=en",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://www.fasihtts.com/api/local-currency",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://us.i.posthog.com/api/surveys/?token=phc_z3BDd4CPqkc7u8tr9z2pXPukp4B32k3eCJeUFvY4GekM&_=1797693519848",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "application/json",
+          "url": "https://us.i.posthog.com/flags/?v=2&only_evaluate_survey_feature_flags=true",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "image/gif",
+          "url": "https://www.google.com/pagead/1p-user-list/16631594548/?random=1797693519783&cv=11&fst=1797692400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8f_AW-16631594548za208xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385422~123322201~124411064~125040403~125040411&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.fasihtts.com%2Fen%2Fgenerate%3Fdialect%3Dar-ma%26voice%3Dar-ma-darija-male-2%26source%3Ddialect&rcb=12&frm=0&tiba=Arabic%20Text%20to%20Speech%20Generator%20%7C",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g"
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/plain; charset=UTF-8",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "blob:https://challenges.cloudflare.com/03846ae5-e559-437c-b337-792c35f70736",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 401,
+          "contentType": "text/plain; charset=utf-8",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6c761930b828b1a/1797693520180/332075276b01ff175403945a2c5cbaf939d2e1b96125051b22905f83517cc490/CkUT7S7Y1DYfowYSjO_OJg_-AWM61XcDN1Nd2n3eacgCCk_AWv-lAcetTrTr3fKRbM81lYBpMzfow-gOfyegoAuR--zFhT6TpGHJ9GxPecnFoihXM22q3b8sxzuOifGd9uZO9CXzqaGKUKZltHNY7B-HSm_xoo9HwdVot5Cy3p0oLmwYxGg7guB7OyMlJmbo9OcMO1YkGsL0_hammcY5oWMiRxPUfLzUf6oF-SmbkioCi4a2EBPOsOqz-ZyddjWQ_HOHaTpLnOxutP-nxYPxqyiBGhZSZFzMci2CjR7_lOg5lq1xKjlwDLIPRJPa0wpZXWbB_qLutGl9Ugu",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "blob:https://challenges.cloudflare.com/03846ae5-e559-437c-b337-792c35f70736",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "blob:https://challenges.cloudflare.com/03846ae5-e559-437c-b337-792c35f70736",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "image/png",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a6c761930b828b1a/1797693520183/Cr_8VeGrf4A1-ixS8OW2gcbCJDvNcTcJUZfh-fJF0wDFezwY30MEb8eSqoFtjRwwn0339-KqVcHVezJXkBz5z40BgbwCq2-w-gXvaSsyHUj_v97RBMZnW7G1ssLYm7Gn7q8NsHqIF9blenP5kje90ky2p5DtQsRdhGKbCcE7rhznty7pkAVkQ2qeaFJTYuQ7hU7N7m8DjJEtUdzcRN8uqh8RMnh6eRpJaRrIOLiEKbyLBg6VppMjrB2dF7jkIAoStUCkif1j-faWSWXzuyP36Fv6EEwGb1i4qfB82cVM9ZQ0DZi3H3WDHFsFgcm72uAvw6FzePODY926Po4OSgbe-pfjr1eL8WCuowWSDOeTRULplCmBDpsWMJhQTA86zSnLgsO1oR4SclFjqTAh7",
+          "audio": false
+        },
+        {
+          "type": "post",
+          "phase": "before",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g"
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/plain; charset=UTF-8",
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/4224128796:1797689410:UeRBmxs-7mmaUHdToZGbUEm3TKlgmeDCnlMXT4zOusU/a6c761930b828b1a/CnXZAh_rSxOSalvTpeUQSloMZY5pDDsN4w0AdM40BBtAWn0OAs4k7nnD-_92E2-_rzjLM6HiWdwzY2xbbCWChsdCLRLK566M3-uZzNnSmSM7iyOiRhx7oC80bevfO9Nj3g",
+          "audio": false
+        },
+        {
+          "type": "response",
+          "phase": "before",
+          "status": 200,
+          "contentType": "text/javascript",
+          "url": "blob:https://challenges.cloudflare.com/5516f2b9-9c8c-4a2f-8c23-46fc45337b2c",
+          "audio": false
+        }
+      ],
+      "steps": [
+        "filled-script",
+        "no-generate-button-clicked",
+        "download-button-visible"
+      ],
+      "httpStatus": 200,
+      "initial": {
+        "url": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect",
+        "title": "Arabic Text to Speech Generator | FasihTTS",
+        "bodyText": "Skip to content\nFasihTTS\nHome\nStudio\nGenerate Speech\nTranscribe\nPricing\nSupported Dialects\nGuides\nEN / العربية\n— Language\nLogin\nCreate speech\n\nFasihTTS Studio\n\nCreate Arabic speech\n\nEnter text, choose a language or dialect and voice, then download the finished audio.\n\nTry a starter script:\nShop welcome\nProduct video\nCustomer welcome\nProjects and drafts\nArabic text to convert to speech\n0 characters\nLanguage or dialect\nMoroccan Darija\nVoice\nOmar\nInformative — narration, explainers\nHD\nSelected\nPreview\nLayla\nFirm — clear announcements\nHD\nPreview\nSami\nUpbeat — lively content\nHD\nPreview\nHala\nWarm — welcoming stories\nHD\nPreview\nShow all 24 voices\nVoice design · Paid option\nTone and delivery (optional)\nNatural\nConfident ad\nFriendly social\nCalm narration\nClear explainer\n\nEmotions and scenes\n\nNews\nStorytelling\nCall center\nHappy\nExcited\nSad\nAngry\nFearful\nWhisper\n\nKeep your chosen voice; use instructions for pace and expression. Try “Quietly reassuring, unhurried” or “Curious, lightly surprised.” Results vary. Each new take uses the normal allowance.\n\nFree custom samples\n5 of 5 samples\n2,000 characters left\nGenerate free sample · listen or download\n\n5 custom samples, up to 800 characters each and 2,000 in total every 30 days—no account or card. Listen or download MP3.\n\nFasihTTS\nفصيح للصوت العربي\n\nArabic speech generation with public FasihTTS voice IDs, regional dialect options, long-form workflows, and an official REST API.\n\ninfo@fasihtts.com\nPlatform\nGenerate Speech\nPricing\nVoice design · Beta\nFasihTTS for business\nAPI Documentation\nArabic speech API\nFree Arabic text to speech\nSupported Dialects\nSaudi voiceover\nGulf Arabic voiceover\nKuwaiti voiceover\nIraqi voiceover\nMoroccan Darija voiceover\nDarija voiceover for ads\nArabic voiceover for YouTube\nArabic voiceover for ads\nSaudi and Gulf ad voiceover\nVoix off en darija (français)\nEgyptian text to speech\nArabic AI voice generator\nDarija voiceover for TikTok\nIraqi text to speech\nArabic voice to writing\nDialect speech to text\nVoice note to text\nComparisons and alternatives\nArabic voice guides\nSupport\nContact\nAPI Support\nUsage & Billing\nCompany\nPrivacy & advertising choices\nTerms of Service\n\n© 2026 FasihTTS. All rights reserved.\n\nArabic-first speech tools for real products.",
+        "textareas": [
+          {
+            "index": 0,
+            "id": "tts-text",
+            "name": "",
+            "placeholder": "اكتب النص العربي هنا...",
+            "visible": true,
+            "valueLength": 0
+          }
+        ],
+        "inputs": [
+          {
+            "index": 0,
+            "type": "text",
+            "id": "",
+            "name": "",
+            "placeholder": "",
+            "value": "",
+            "visible": true
+          },
+          {
+            "index": 1,
+            "type": "file",
+            "id": "",
+            "name": "",
+            "placeholder": "",
+            "visible": true
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "id": "tts-style-instruction",
+            "name": "",
+            "placeholder": "For example: warm and professional, with a calm pace",
+            "value": "",
+            "visible": true
+          },
+          {
+            "index": 3,
+            "type": "hidden",
+            "id": "cf-chl-widget-n6amt_response",
+            "name": "cf-turnstile-response",
+            "placeholder": "",
+            "visible": false
+          }
+        ],
+        "selects": [],
+        "buttons": [
+          {
+            "index": 0,
+            "id": "radix-:r1:",
+            "text": "EN / العربية\n— Language",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "id": "",
+            "text": "Open menu",
+            "disabled": false,
+            "visible": false
+          },
+          {
+            "index": 2,
+            "id": "",
+            "text": "Shop welcome",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 3,
+            "id": "",
+            "text": "Product video",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 4,
+            "id": "",
+            "text": "Customer welcome",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 5,
+            "id": "",
+            "text": "",
+            "disabled": true,
+            "visible": true
+          },
+          {
+            "index": 6,
+            "id": "",
+            "text": "",
+            "disabled": true,
+            "visible": true
+          },
+          {
+            "index": 7,
+            "id": "",
+            "text": "Moroccan Darija",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 8,
+            "id": "ar-ma-darija-male-2",
+            "text": "Omar\nInformative — narration, explainers\nHD\nSelected",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 9,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 10,
+            "id": "ar-ma-darija-female-2",
+            "text": "Layla\nFirm — clear announcements\nHD",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 11,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 12,
+            "id": "ar-ma-sami-male-2",
+            "text": "Sami\nUpbeat — lively content\nHD",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 13,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 14,
+            "id": "ar-ma-hala-female-2",
+            "text": "Hala\nWarm — welcoming stories\nHD",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 15,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 16,
+            "id": "",
+            "text": "Show all 24 voices",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 17,
+            "id": "",
+            "text": "Voice design · Paid option",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 18,
+            "id": "",
+            "text": "Natural",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 19,
+            "id": "",
+            "text": "Confident ad",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 20,
+            "id": "",
+            "text": "Friendly social",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 21,
+            "id": "",
+            "text": "Calm narration",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 22,
+            "id": "",
+            "text": "Clear explainer",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 23,
+            "id": "",
+            "text": "News",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 24,
+            "id": "",
+            "text": "Storytelling",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 25,
+            "id": "",
+            "text": "Call center",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 26,
+            "id": "",
+            "text": "Happy",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 27,
+            "id": "",
+            "text": "Excited",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 28,
+            "id": "",
+            "text": "Sad",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 29,
+            "id": "",
+            "text": "Angry",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 30,
+            "id": "",
+            "text": "Fearful",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 31,
+            "id": "",
+            "text": "Whisper",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 32,
+            "id": "",
+            "text": "Generate free sample · listen or download",
+            "disabled": true,
+            "visible": true
+          },
+          {
+            "index": 33,
+            "id": "",
+            "text": "Platform",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 34,
+            "id": "",
+            "text": "Support",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 35,
+            "id": "",
+            "text": "Company",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "links": [
+          {
+            "index": 0,
+            "text": "Skip to content",
+            "href": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect#main-content",
+            "visible": true
+          },
+          {
+            "index": 3,
+            "text": "Studio",
+            "href": "https://www.fasihtts.com/en/generate?tab=tts",
+            "visible": true
+          },
+          {
+            "index": 4,
+            "text": "Generate Speech",
+            "href": "https://www.fasihtts.com/en/generate",
+            "visible": true
+          },
+          {
+            "index": 9,
+            "text": "Login",
+            "href": "https://www.fasihtts.com/en/login",
+            "visible": true
+          },
+          {
+            "index": 10,
+            "text": "Create speech",
+            "href": "https://www.fasihtts.com/en/generate",
+            "visible": true
+          },
+          {
+            "index": 13,
+            "text": "Generate Speech",
+            "href": "https://www.fasihtts.com/en/generate",
+            "visible": true
+          },
+          {
+            "index": 15,
+            "text": "Voice design · Beta",
+            "href": "https://www.fasihtts.com/en/voice-design",
+            "visible": true
+          },
+          {
+            "index": 18,
+            "text": "Arabic speech API",
+            "href": "https://www.fasihtts.com/en/developers",
+            "visible": true
+          },
+          {
+            "index": 19,
+            "text": "Free Arabic text to speech",
+            "href": "https://www.fasihtts.com/en/text-to-speech",
+            "visible": true
+          },
+          {
+            "index": 21,
+            "text": "Saudi voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/saudi-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 22,
+            "text": "Gulf Arabic voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/gulf-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 23,
+            "text": "Kuwaiti voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/kuwaiti-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 24,
+            "text": "Iraqi voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/iraqi-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 25,
+            "text": "Moroccan Darija voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/moroccan-darija-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 26,
+            "text": "Darija voiceover for ads",
+            "href": "https://www.fasihtts.com/en/voiceover/darija",
+            "visible": true
+          },
+          {
+            "index": 27,
+            "text": "Arabic voiceover for YouTube",
+            "href": "https://www.fasihtts.com/en/voiceover/youtube",
+            "visible": true
+          },
+          {
+            "index": 28,
+            "text": "Arabic voiceover for ads",
+            "href": "https://www.fasihtts.com/en/voiceover/ads",
+            "visible": true
+          },
+          {
+            "index": 29,
+            "text": "Saudi and Gulf ad voiceover",
+            "href": "https://www.fasihtts.com/en/voiceover/saudi-gulf-ads",
+            "visible": true
+          },
+          {
+            "index": 31,
+            "text": "Egyptian text to speech",
+            "href": "https://www.fasihtts.com/en/text-to-speech/egyptian",
+            "visible": true
+          },
+          {
+            "index": 32,
+            "text": "Arabic AI voice generator",
+            "href": "https://www.fasihtts.com/en/text-to-speech/voice-generator",
+            "visible": true
+          },
+          {
+            "index": 33,
+            "text": "Darija voiceover for TikTok",
+            "href": "https://www.fasihtts.com/en/text-to-speech/tiktok",
+            "visible": true
+          },
+          {
+            "index": 34,
+            "text": "Iraqi text to speech",
+            "href": "https://www.fasihtts.com/en/text-to-speech/iraqi",
+            "visible": true
+          },
+          {
+            "index": 35,
+            "text": "Arabic voice to writing",
+            "href": "https://www.fasihtts.com/en/speech-to-text/voice-to-writing",
+            "visible": true
+          },
+          {
+            "index": 36,
+            "text": "Dialect speech to text",
+            "href": "https://www.fasihtts.com/en/speech-to-text/dialects",
+            "visible": true
+          },
+          {
+            "index": 37,
+            "text": "Voice note to text",
+            "href": "https://www.fasihtts.com/en/speech-to-text/voice-notes",
+            "visible": true
+          },
+          {
+            "index": 39,
+            "text": "Arabic voice guides",
+            "href": "https://www.fasihtts.com/en/resources",
+            "visible": true
+          }
+        ],
+        "audio": []
+      },
+      "final": {
+        "url": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect",
+        "title": "Arabic Text to Speech Generator | FasihTTS",
+        "bodyText": "Skip to content\nFasihTTS\nHome\nStudio\nGenerate Speech\nTranscribe\nPricing\nSupported Dialects\nGuides\nEN / العربية\n— Language\nLogin\nCreate speech\n\nFasihTTS Studio\n\nCreate Arabic speech\n\nEnter text, choose a language or dialect and voice, then download the finished audio.\n\nProjects and drafts\nArabic text to convert to speech\n514 characters\nLanguage or dialect\nMoroccan Darija\nVoice\nOmar\nInformative — narration, explainers\nHD\nSelected\nPreview\nLayla\nFirm — clear announcements\nHD\nPreview\nSami\nUpbeat — lively content\nHD\nPreview\nHala\nWarm — welcoming stories\nHD\nPreview\nShow all 24 voices\nVoice design · Paid option\nTone and delivery (optional)\nNatural\nConfident ad\nFriendly social\nCalm narration\nClear explainer\n\nEmotions and scenes\n\nNews\nStorytelling\nCall center\nHappy\nExcited\nSad\nAngry\nFearful\nWhisper\n\nKeep your chosen voice; use instructions for pace and expression. Try “Quietly reassuring, unhurried” or “Curious, lightly surprised.” Results vary. Each new take uses the normal allowance.\n\nFree custom samples\n5 of 5 samples\n2,000 characters left\n\n513 / 800 characters for this sample\n\nGenerate free sample · listen or download\n\n5 custom samples, up to 800 characters each and 2,000 in total every 30 days—no account or card. Listen or download MP3.\n\nFasihTTS\nفصيح للصوت العربي\n\nArabic speech generation with public FasihTTS voice IDs, regional dialect options, long-form workflows, and an official REST API.\n\ninfo@fasihtts.com\nPlatform\nGenerate Speech\nPricing\nVoice design · Beta\nFasihTTS for business\nAPI Documentation\nArabic speech API\nFree Arabic text to speech\nSupported Dialects\nSaudi voiceover\nGulf Arabic voiceover\nKuwaiti voiceover\nIraqi voiceover\nMoroccan Darija voiceover\nDarija voiceover for ads\nArabic voiceover for YouTube\nArabic voiceover for ads\nSaudi and Gulf ad voiceover\nVoix off en darija (français)\nEgyptian text to speech\nArabic AI voice generator\nDarija voiceover for TikTok\nIraqi text to speech\nArabic voice to writing\nDialect speech to text\nVoice note to text\nComparisons and alternatives\nArabic voice guides\nSupport\nContact\nAPI Support\nUsage & Billing\nCompany\nPrivacy & advertising choices\nTerms of Service\n\n© 2026 FasihTTS. All rights reserved.\n\nArabic-first speech tools for real products.",
+        "textareas": [
+          {
+            "index": 0,
+            "id": "tts-text",
+            "name": "",
+            "placeholder": "اكتب النص العربي هنا...",
+            "visible": true,
+            "valueLength": 514
+          }
+        ],
+        "inputs": [
+          {
+            "index": 0,
+            "type": "text",
+            "id": "",
+            "name": "",
+            "placeholder": "",
+            "value": "",
+            "visible": true
+          },
+          {
+            "index": 1,
+            "type": "file",
+            "id": "",
+            "name": "",
+            "placeholder": "",
+            "visible": true
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "id": "tts-style-instruction",
+            "name": "",
+            "placeholder": "For example: warm and professional, with a calm pace",
+            "value": "",
+            "visible": true
+          },
+          {
+            "index": 3,
+            "type": "hidden",
+            "id": "cf-chl-widget-n6amt_response",
+            "name": "cf-turnstile-response",
+            "placeholder": "",
+            "visible": false
+          }
+        ],
+        "selects": [],
+        "buttons": [
+          {
+            "index": 0,
+            "id": "radix-:r1:",
+            "text": "EN / العربية\n— Language",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "id": "",
+            "text": "Open menu",
+            "disabled": false,
+            "visible": false
+          },
+          {
+            "index": 2,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 3,
+            "id": "",
+            "text": "",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 4,
+            "id": "",
+            "text": "Moroccan Darija",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 5,
+            "id": "ar-ma-darija-male-2",
+            "text": "Omar\nInformative — narration, explainers\nHD\nSelected",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 6,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 7,
+            "id": "ar-ma-darija-female-2",
+            "text": "Layla\nFirm — clear announcements\nHD",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 8,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 9,
+            "id": "ar-ma-sami-male-2",
+            "text": "Sami\nUpbeat — lively content\nHD",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 10,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 11,
+            "id": "ar-ma-hala-female-2",
+            "text": "Hala\nWarm — welcoming stories\nHD",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 12,
+            "id": "",
+            "text": "Preview",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 13,
+            "id": "",
+            "text": "Show all 24 voices",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 14,
+            "id": "",
+            "text": "Voice design · Paid option",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 15,
+            "id": "",
+            "text": "Natural",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 16,
+            "id": "",
+            "text": "Confident ad",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 17,
+            "id": "",
+            "text": "Friendly social",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 18,
+            "id": "",
+            "text": "Calm narration",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 19,
+            "id": "",
+            "text": "Clear explainer",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 20,
+            "id": "",
+            "text": "News",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 21,
+            "id": "",
+            "text": "Storytelling",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 22,
+            "id": "",
+            "text": "Call center",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 23,
+            "id": "",
+            "text": "Happy",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 24,
+            "id": "",
+            "text": "Excited",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 25,
+            "id": "",
+            "text": "Sad",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 26,
+            "id": "",
+            "text": "Angry",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 27,
+            "id": "",
+            "text": "Fearful",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 28,
+            "id": "",
+            "text": "Whisper",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 29,
+            "id": "",
+            "text": "Generate free sample · listen or download",
+            "disabled": true,
+            "visible": true
+          },
+          {
+            "index": 30,
+            "id": "",
+            "text": "Platform",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 31,
+            "id": "",
+            "text": "Support",
+            "disabled": false,
+            "visible": true
+          },
+          {
+            "index": 32,
+            "id": "",
+            "text": "Company",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "links": [
+          {
+            "index": 0,
+            "text": "Skip to content",
+            "href": "https://www.fasihtts.com/en/generate?dialect=ar-ma&voice=ar-ma-darija-male-2&source=dialect#main-content",
+            "visible": true
+          },
+          {
+            "index": 3,
+            "text": "Studio",
+            "href": "https://www.fasihtts.com/en/generate?tab=tts",
+            "visible": true
+          },
+          {
+            "index": 4,
+            "text": "Generate Speech",
+            "href": "https://www.fasihtts.com/en/generate",
+            "visible": true
+          },
+          {
+            "index": 9,
+            "text": "Login",
+            "href": "https://www.fasihtts.com/en/login",
+            "visible": true
+          },
+          {
+            "index": 10,
+            "text": "Create speech",
+            "href": "https://www.fasihtts.com/en/generate",
+            "visible": true
+          },
+          {
+            "index": 13,
+            "text": "Generate Speech",
+            "href": "https://www.fasihtts.com/en/generate",
+            "visible": true
+          },
+          {
+            "index": 15,
+            "text": "Voice design · Beta",
+            "href": "https://www.fasihtts.com/en/voice-design",
+            "visible": true
+          },
+          {
+            "index": 18,
+            "text": "Arabic speech API",
+            "href": "https://www.fasihtts.com/en/developers",
+            "visible": true
+          },
+          {
+            "index": 19,
+            "text": "Free Arabic text to speech",
+            "href": "https://www.fasihtts.com/en/text-to-speech",
+            "visible": true
+          },
+          {
+            "index": 21,
+            "text": "Saudi voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/saudi-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 22,
+            "text": "Gulf Arabic voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/gulf-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 23,
+            "text": "Kuwaiti voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/kuwaiti-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 24,
+            "text": "Iraqi voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/iraqi-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 25,
+            "text": "Moroccan Darija voiceover",
+            "href": "https://www.fasihtts.com/en/dialects/moroccan-darija-arabic-tts",
+            "visible": true
+          },
+          {
+            "index": 26,
+            "text": "Darija voiceover for ads",
+            "href": "https://www.fasihtts.com/en/voiceover/darija",
+            "visible": true
+          },
+          {
+            "index": 27,
+            "text": "Arabic voiceover for YouTube",
+            "href": "https://www.fasihtts.com/en/voiceover/youtube",
+            "visible": true
+          },
+          {
+            "index": 28,
+            "text": "Arabic voiceover for ads",
+            "href": "https://www.fasihtts.com/en/voiceover/ads",
+            "visible": true
+          },
+          {
+            "index": 29,
+            "text": "Saudi and Gulf ad voiceover",
+            "href": "https://www.fasihtts.com/en/voiceover/saudi-gulf-ads",
+            "visible": true
+          },
+          {
+            "index": 31,
+            "text": "Egyptian text to speech",
+            "href": "https://www.fasihtts.com/en/text-to-speech/egyptian",
+            "visible": true
+          },
+          {
+            "index": 32,
+            "text": "Arabic AI voice generator",
+            "href": "https://www.fasihtts.com/en/text-to-speech/voice-generator",
+            "visible": true
+          },
+          {
+            "index": 33,
+            "text": "Darija voiceover for TikTok",
+            "href": "https://www.fasihtts.com/en/text-to-speech/tiktok",
+            "visible": true
+          },
+          {
+            "index": 34,
+            "text": "Iraqi text to speech",
+            "href": "https://www.fasihtts.com/en/text-to-speech/iraqi",
+            "visible": true
+          },
+          {
+            "index": 35,
+            "text": "Arabic voice to writing",
+            "href": "https://www.fasihtts.com/en/speech-to-text/voice-to-writing",
+            "visible": true
+          },
+          {
+            "index": 36,
+            "text": "Dialect speech to text",
+            "href": "https://www.fasihtts.com/en/speech-to-text/dialects",
+            "visible": true
+          },
+          {
+            "index": 37,
+            "text": "Voice note to text",
+            "href": "https://www.fasihtts.com/en/speech-to-text/voice-notes",
+            "visible": true
+          },
+          {
+            "index": 39,
+            "text": "Arabic voice guides",
+            "href": "https://www.fasihtts.com/en/resources",
+            "visible": true
+          }
+        ],
+        "audio": []
+      },
+      "files": [],
+      "success": false
+    }
+  }
+}
