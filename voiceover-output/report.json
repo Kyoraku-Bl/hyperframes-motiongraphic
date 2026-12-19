@@ -1,0 +1,388 @@
+{
+  "createdAt": "2026-12-19T15:15:56.977Z",
+  "phrases": [
+    "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "المبيعات وحدها ما كتعنيش الربح.",
+    "مع حاسبة Budgetly، دخل رقم المبيعات وتكلفة المنتج.",
+    "زيد مصاريف الإعلانات ورسوم بوابة الدفع.",
+    "ولا تنسَ الإرجاع أو رفض الدفع عند التسليم.",
+    "كتحسب ليك الربح الصافي الحقيقي والهامش.",
+    "ونقطة التعادل ديال الإعلانات، باش تعرف واش الحملة مربحة قبل ما تزيد الميزانية.",
+    "والأهم: الحاسبة مجانية، بلا حساب وبلا إيميل.",
+    "الأرقام كتخدم غير فالمتصفح ديالك، وما كتتسجلش.",
+    "جربها دابا على Budgetly Online Calculator، وخذ قرارات الإعلانات بأرقام واضحة."
+  ],
+  "attempts": [
+    {
+      "index": 1,
+      "text": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+      "startedAt": "2026-12-19T15:16:07.435Z",
+      "audioSource": "blob:https://chenxie95-habibi-tts.hf.space/e20f7e8c-ba85-4d3d-a387-20440eb7e0d2",
+      "output": "habibi-mar-01.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "6.217125",
+          "size": "99474"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 2,
+      "text": "المبيعات وحدها ما كتعنيش الربح.",
+      "startedAt": "2026-12-19T15:16:11.336Z",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/2fad6d6dd8ff877195df25e11902397b919ef78e46f656bb5cee25e0a7b126db/audio.wav",
+      "output": "habibi-mar-02.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "4.490667",
+          "size": "215596"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 3,
+      "text": "مع حاسبة Budgetly، دخل رقم المبيعات وتكلفة المنتج.",
+      "startedAt": "2026-12-19T15:16:15.160Z",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-03.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 4,
+      "text": "زيد مصاريف الإعلانات ورسوم بوابة الدفع.",
+      "startedAt": "2026-12-19T15:16:18.818Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n×\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-04.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 5,
+      "text": "ولا تنسَ الإرجاع أو رفض الدفع عند التسليم.",
+      "startedAt": "2026-12-19T15:16:22.541Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n(2)\n×\nYou have exceeded your ZeroGPU runs limit\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-05.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 6,
+      "text": "كتحسب ليك الربح الصافي الحقيقي والهامش.",
+      "startedAt": "2026-12-19T15:16:26.209Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n(3)\n×\nYou have exceeded your ZeroGPU runs limit\nYou have exceeded your ZeroGPU runs limit\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-06.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 7,
+      "text": "ونقطة التعادل ديال الإعلانات، باش تعرف واش الحملة مربحة قبل ما تزيد الميزانية.",
+      "startedAt": "2026-12-19T15:16:29.892Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n×\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-07.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 8,
+      "text": "والأهم: الحاسبة مجانية، بلا حساب وبلا إيميل.",
+      "startedAt": "2026-12-19T15:16:33.573Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n(2)\n×\nYou have exceeded your ZeroGPU runs limit\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-08.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 9,
+      "text": "الأرقام كتخدم غير فالمتصفح ديالك، وما كتتسجلش.",
+      "startedAt": "2026-12-19T15:16:37.258Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n(3)\n×\nYou have exceeded your ZeroGPU runs limit\nYou have exceeded your ZeroGPU runs limit\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-09.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    },
+    {
+      "index": 10,
+      "text": "جربها دابا على Budgetly Online Calculator، وخذ قرارات الإعلانات بأرقام واضحة.",
+      "startedAt": "2026-12-19T15:16:40.934Z",
+      "bodyTail": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\n0:00\n0:06\n1x\nError\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nError\nNumber\nError\nSynthesized Audio\n0:00\n0:04\n1x\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nError\n×\nYou have exceeded your ZeroGPU runs limit\nchenxie95\n/\nHabibi-TTS\n\n13",
+      "audioSource": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav",
+      "output": "habibi-mar-10.wav",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.552000",
+          "size": "170540"
+        }
+      },
+      "success": true
+    }
+  ],
+  "httpStatus": 200,
+  "initialText": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis\n\nThis is an online demo for Habibi-TTS.\n\nSeveral notes:\n\nUse more qualified reference audio instead of default, ensure less than 12 seconds (use ✂ to clip)\nProvide an exactly matched reference text, which ends with proper punctuation, e.g. a period\nEnsure the audio is fully uploaded before generating\nIf any issues, try convert to WAV or MP3 format first\n\nThe terminology (three letters capitalized) does not reflect any official classification for Arabic.\n\nChoose TTS Language\nChoose TTS Model\nBasic-TTS\nMulti-Speech\nBasic-TTS\nMulti-Speech\nReference Audio\nDrop Audio Here\n- or -\nClick to Upload\nReference Text\nText to Generate\nSynthesize\nRandomize Seed\n\nCheck to use a random seed for each generation. Uncheck to use the seed specified.\n\nNumber\nSynthesized Audio\nExample Prompts\nReference Audio\tReference Text\n\nMSA.mp3\n\t\nكان اللعيب حاضرًا في العديد من الأنشطة والفعاليات المرتبطة ب...\nUse via API\n·\nBuilt with Gradio\n·\nSettings\nchenxie95\n/\nHabibi-TTS\n\n13",
+  "marExampleCount": 0,
+  "dropdownCount": 0,
+  "fileInputCount": 1,
+  "textboxCount": 2,
+  "visibleTextboxCount": 2,
+  "labels": [
+    " Reference Audio",
+    " Reference Text     ",
+    " Text to Generate     ",
+    " Randomize Seed",
+    " Number   ",
+    " Synthesized Audio"
+  ],
+  "synthesizeCount": 1,
+  "network": [
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/_app/immutable/assets/Upload.B9AbOy1B.css"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/_app/immutable/assets/ImageUploader.79Z_jqCu.css"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/_app/immutable/assets/FileUpload.DhzRhTM7.css"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/info"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/upload_progress?upload_id=toe3ivraslp"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/upload?upload_id=toe3ivraslp"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/43a1a777a34fd7f822f0cc376a5c614cba2339f650b7517202b3d076b3862306/MAR.mp3"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/2fad6d6dd8ff877195df25e11902397b919ef78e46f656bb5cee25e0a7b126db/audio.wav"
+    },
+    {
+      "status": 206,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/2fad6d6dd8ff877195df25e11902397b919ef78e46f656bb5cee25e0a7b126db/audio.wav"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav"
+    },
+    {
+      "status": 206,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/file=/tmp/gradio/18bb0abfae7831e1eb5c2d82c14a8931c40eb836012dc9b03408a528fb4e1f31/audio.wav"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/join?"
+    },
+    {
+      "status": 200,
+      "url": "https://chenxie95-habibi-tts.hf.space/gradio_api/queue/data?session_hash=pwd9645sq9q"
+    }
+  ]
+}
