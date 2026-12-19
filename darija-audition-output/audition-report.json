@@ -1,0 +1,168 @@
+{
+  "purpose": "One-line technical audition only; not inserted into the reel and not approved for publication.",
+  "createdAt": "2026-12-19T15:50:38Z",
+  "approval": "pending-human-Moroccan-listening",
+  "anonymousPublicApi": true,
+  "space": {
+    "id": "silma-ai/silma-tts-v1-demo",
+    "revision": "fa37bc0dd1e7320cd19776278f78b9beebeebf41",
+    "endpoint": "/do_inference"
+  },
+  "synthesisModel": {
+    "id": "silma-ai/silma-tts",
+    "documentedRevision": "226dd7a65cadf51f9a6dbe3953fc89003b3844d5",
+    "license": "Apache-2.0",
+    "advertisedLanguages": [
+      "ar",
+      "en"
+    ],
+    "darijaSupportClaimed": false,
+    "hostedAppPinsModelRevision": false
+  },
+  "reference": {
+    "modelId": "audarai/Audar-TTS-V1-Flash",
+    "revision": "addf2d80538edab4de2103843678825bc11ddce1",
+    "file": "samples/demo_male_1_en.wav",
+    "expectedSha256": "bdfb925bfc2e021b229ef32dc220667fd0cba75016de1c6040dcc228aa108721",
+    "voice": "demo_male_1",
+    "gender": "male",
+    "synthetic": true,
+    "realPersonCloningConsentRequired": false,
+    "license": "AudarAI Open License v1.0; gallery voices explicitly free to use",
+    "licenseUrl": "https://www.audarai.com/license/audarai-open-license-v1.0/",
+    "captionSource": "https://huggingface.co/audarai/Audar-TTS-V1-Flash/blob/addf2d80538edab4de2103843678825bc11ddce1/README.md#voice-gallery",
+    "publishedCaption": "Oh, you have to hear this — [excited] we just closed the biggest deal of the entire year, and honestly, I still can't quite believe it!",
+    "spokenTranscript": "Oh, you have to hear this — we just closed the biggest deal of the entire year, and honestly, I still can't quite believe it!",
+    "transcriptNote": "Removed only the inline [excited] control tag; the model card says tags are highlighted, not spoken.",
+    "probe": {
+      "durationSeconds": 7.86,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.11980723362149548,
+      "peak": 1.0,
+      "bytes": 377324,
+      "sha256": "bdfb925bfc2e021b229ef32dc220667fd0cba75016de1c6040dcc228aa108721"
+    },
+    "sha256Verified": true
+  },
+  "script": {
+    "source": "budgetly-calculator-reel/assets/audio/badr-audition-script.txt",
+    "line": 1,
+    "original": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "submitted": "وَاش كَتَبِيع بْزَاف، وَلَكِن بَاقِي مَا عَارْفَش شْحَال كِيبْقَى لِيك فَالْأَخِير؟",
+    "pronunciationMarksOnly": true
+  },
+  "checks": {
+    "pronunciationMarksPreserveScript": true,
+    "hostedRequestCompleted": true,
+    "nonSilentAudio": true,
+    "finiteSamples": true,
+    "silenceAnalysis": "[aist#0:0/pcm_s16le @ 0x5614c11c8f40] Guessed Channel Layout: mono\nInput #0, wav, from '/home/runner/work/hyperframes-motiongraphic/hyperframes-motiongraphic/darija-audition-output/silma-darija-line-01.wav':\n  Duration: 00:00:04.00, bitrate: 384 kb/s\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, mono, s16, 384 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))\nPress [q] to stop, [?] for help\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf62.3.100\n  Stream #0:0: Audio: pcm_s16le, 24000 Hz, mono, s16, 384 kb/s\n    Metadata:\n      encoder         : Lavc62.11.100 pcm_s16le\n[out#0/null @ 0x5614c1190e40] video:0KiB audio:187KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:03.99 bitrate=N/A speed=3.68e+03x elapsed=0:00:00.00    \n",
+    "asrDetectedSpeech": true
+  },
+  "candidate": {
+    "file": "silma-darija-line-01.wav",
+    "probe": {
+      "durationSeconds": 3.9955416666666665,
+      "sampleRate": 24000,
+      "channels": 1,
+      "rms": 0.14625762113431381,
+      "peak": 0.985198974609375,
+      "bytes": 191830,
+      "sha256": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423"
+    }
+  },
+  "asr": {
+    "model": "faster-whisper turbo",
+    "language": "ar",
+    "languageProbability": 1,
+    "duration": 3.9955625,
+    "initialPromptUsed": false,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 3.96,
+        "text": " واش كتب يا باكن باقي ما عرفش حال كيبقى ليك فالأخير",
+        "avgLogprob": -0.22110585010412967,
+        "noSpeechProb": 5.292054572336724e-10,
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.3,
+            "word": " واش",
+            "probability": 0.7966062426567078
+          },
+          {
+            "start": 0.3,
+            "end": 0.58,
+            "word": " كتب",
+            "probability": 0.9647611180941263
+          },
+          {
+            "start": 0.58,
+            "end": 0.68,
+            "word": " يا",
+            "probability": 0.6600865125656128
+          },
+          {
+            "start": 0.68,
+            "end": 1.04,
+            "word": " باكن",
+            "probability": 0.7673557996749878
+          },
+          {
+            "start": 1.04,
+            "end": 1.48,
+            "word": " باقي",
+            "probability": 0.8904322584470113
+          },
+          {
+            "start": 1.48,
+            "end": 1.7,
+            "word": " ما",
+            "probability": 0.959520161151886
+          },
+          {
+            "start": 1.7,
+            "end": 2.46,
+            "word": " عرفش",
+            "probability": 0.5994532903035482
+          },
+          {
+            "start": 2.46,
+            "end": 2.8,
+            "word": " حال",
+            "probability": 0.9615496098995209
+          },
+          {
+            "start": 2.8,
+            "end": 3.32,
+            "word": " كيبقى",
+            "probability": 0.8803076148033142
+          },
+          {
+            "start": 3.32,
+            "end": 3.48,
+            "word": " ليك",
+            "probability": 0.9382885992527008
+          },
+          {
+            "start": 3.48,
+            "end": 3.96,
+            "word": " فالأخير",
+            "probability": 0.8398896932601929
+          }
+        ]
+      }
+    ],
+    "recognizedText": "واش كتب يا باكن باقي ما عرفش حال كيبقى ليك فالأخير",
+    "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "characterSimilarity": 0.8888888888888888,
+    "wordErrorRate": 0.5454545454545454,
+    "wordCount": 11,
+    "interpretationLimit": "ASR similarity is not accent validation, listening approval, or linguistic certification."
+  },
+  "technicalQaCompleted": true,
+  "finishedAt": "2026-12-19T15:51:05Z"
+}
