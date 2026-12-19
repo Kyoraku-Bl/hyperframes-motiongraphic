@@ -436,12 +436,25 @@ def run_asr(audio: Path) -> dict:
     }
 
 
-def measure_loudness(path: Path) -> dict:
+def measure_loudness(path: Path) -> tuple[dict, str]:
     result = subprocess.run([
         "ffmpeg", "-hide_banner", "-nostats", "-i", str(path),
         "-af", "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-",
     ], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, check=True).stdout
-    return json.loads(result[result.rfind("{"):])
+    # FFmpeg builds can emit extra log lines or more than one JSON object.
+    # Decode complete objects instead of slicing at the last opening brace.
+    decoder = json.JSONDecoder()
+    measurements = []
+    for match in re.finditer(r"(?m)^\{", result):
+        try:
+            value, _ = decoder.raw_decode(result[match.start():])
+        except json.JSONDecodeError:
+            continue
+        if isinstance(value, dict) and {"input_i", "input_tp", "input_lra", "input_thresh"} <= value.keys():
+            measurements.append(value)
+    if not measurements:
+        raise RuntimeError(f"No loudnorm measurement object found in FFmpeg output:\n{result[-4000:]}")
+    return measurements[-1], result
 
 
 def write_rights() -> None:
@@ -551,7 +564,9 @@ def main() -> None:
         "-af", "silencedetect=noise=-35dB:d=0.6", "-f", "null", "-",
     ], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, check=True).stdout
     report["checks"]["silenceAnalysis"] = silence
-    report["checks"]["loudnessAnalysis"] = measure_loudness(candidate)
+    loudness, loudness_log = measure_loudness(candidate)
+    report["checks"]["loudnessAnalysis"] = loudness
+    report["checks"]["loudnessRawLog"] = loudness_log
     save_report()
 
     gc.collect()
