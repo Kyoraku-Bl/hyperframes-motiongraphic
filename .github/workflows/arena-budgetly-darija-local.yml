@@ -1,4 +1,4 @@
-name: Arena Budgetly SILMA Darija Audition
+name: Arena Budgetly SILMA Local Darija Audition
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
       - arena/0189984c-hyperframes-motiongraphic
     paths:
       - .github/workflows/arena-budgetly-darija-local.yml
-      - scripts/arena_budgetly_silma_audition.py
+      - scripts/arena_budgetly_silma_local_audition.py
       - budgetly-calculator-reel/assets/audio/badr-audition-script.txt
   workflow_dispatch:
 
@@ -14,13 +14,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: arena-budgetly-silma-audition
+  group: arena-budgetly-silma-local-audition
   cancel-in-progress: false
 
 jobs:
   audition:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     env:
       HF_HUB_DISABLE_TELEMETRY: '1'
       TOKENIZERS_PARALLELISM: 'false'
@@ -37,19 +37,39 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install hosted-audition and independent ASR tools
+      - name: Install pinned local CPU synthesis and independent ASR tools
         run: |
           python -m pip install --upgrade pip setuptools wheel
           python -m pip install \
-            gradio_client==2.7.2 \
-            huggingface_hub==1.16.4 \
+            torch==2.6.0 \
+            torchaudio==2.6.0 \
+            --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install \
+            huggingface_hub==0.36.2 \
             faster-whisper==1.2.1 \
             soundfile==0.13.1 \
-            numpy==1.26.4
+            numpy==1.26.4 \
+            vocos==0.1.0 \
+            x-transformers==1.44.8 \
+            torchdiffeq==0.2.5 \
+            librosa==0.10.2.post1 \
+            matplotlib==3.9.2 \
+            pydub==0.25.1 \
+            tqdm==4.67.1 \
+            hydra-core==1.3.2 \
+            omegaconf==2.3.0 \
+            transformers==4.46.3 \
+            safetensors==0.4.5
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
-      - name: Run one anonymous synthetic-reference audition
-        run: python scripts/arena_budgetly_silma_audition.py
+      - name: Clone the pinned SILMA source
+        run: |
+          mkdir -p .audition-work
+          git clone https://github.com/SILMA-AI/silma-tts.git .audition-work/silma-src
+          git -C .audition-work/silma-src checkout 409fb713514bad72613993258012aecc3ae67785
+
+      - name: Run one local synthetic-reference audition
+        run: python scripts/arena_budgetly_silma_local_audition.py
 
       - name: Publish only the unapproved candidate and QA through Git
         if: always()
@@ -59,7 +79,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add darija-audition-output
             if ! git diff --cached --quiet; then
-              git commit -m "[skip ci] chore: publish unapproved SILMA Darija audition"
+              git commit -m "[skip ci] chore: publish unapproved local SILMA audition"
               git push origin HEAD:arena/0189984c-hyperframes-motiongraphic
             fi
           fi
@@ -68,7 +88,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: budgetly-silma-darija-audition
+          name: budgetly-silma-local-darija-audition
           path: darija-audition-output/
           if-no-files-found: warn
           retention-days: 7
