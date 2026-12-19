@@ -2,7 +2,7 @@
 """Run one anonymous, hosted SILMA Darija audition with a synthetic reference.
 
 This script deliberately does not touch the reel, its captions, or its mix.  The
-reference is Audar's synthetic demo_male_1 English gallery sample, not a real
+reference is Audar's synthetic demo_male_1 Arabic gallery sample, not a real
 person's recording.  Its spoken transcript comes from Audar's official model
 card, which says that gallery captions match the audio word for word and that
 inline expression tags are highlighted rather than spoken.
@@ -41,7 +41,10 @@ WORK = ROOT / ".audition-work"
 OUTPUT = ROOT / "darija-audition-output"
 WORK.mkdir(parents=True, exist_ok=True)
 OUTPUT.mkdir(parents=True, exist_ok=True)
-REPORT_PATH = OUTPUT / "audition-report.json"
+VARIANT = "arref"
+REPORT_PATH = OUTPUT / f"audition-{VARIANT}-report.json"
+RIGHTS_PATH = OUTPUT / f"RIGHTS-{VARIANT}.md"
+CANDIDATE_STEM = f"silma-darija-line-01-{VARIANT}"
 
 SPACE_ID = "silma-ai/silma-tts-v1-demo"
 SPACE_REVISION = "fa37bc0dd1e7320cd19776278f78b9beebeebf41"
@@ -49,15 +52,15 @@ SILMA_MODEL_ID = "silma-ai/silma-tts"
 SILMA_MODEL_REVISION = "226dd7a65cadf51f9a6dbe3953fc89003b3844d5"
 AUDAR_MODEL_ID = "audarai/Audar-TTS-V1-Flash"
 AUDAR_MODEL_REVISION = "addf2d80538edab4de2103843678825bc11ddce1"
-REFERENCE_FILE = "samples/demo_male_1_en.wav"
-REFERENCE_SHA256 = "bdfb925bfc2e021b229ef32dc220667fd0cba75016de1c6040dcc228aa108721"
+REFERENCE_FILE = "samples/demo_male_1_ar.wav"
+REFERENCE_SHA256 = "5b5178a399f3106d4fca48f2090546631bf4d96b6babfe56914c08f141d84164"
 REFERENCE_TEXT = (
-    "Oh, you have to hear this — we just closed the biggest deal of the entire year, "
-    "and honestly, I still can't quite believe it!"
+    "لا يمكنني الانتظار لأخبرك — لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، "
+    "وصدّقني، إنه أجمل شعورٍ على الإطلاق!"
 )
 REFERENCE_CAPTION_WITH_TAGS = (
-    "Oh, you have to hear this — [excited] we just closed the biggest deal of the entire year, "
-    "and honestly, I still can't quite believe it!"
+    "لا يمكنني الانتظار لأخبرك — [excited] لقد أنجزنا المشروع أخيراً بعد كلّ هذا التعب، "
+    "[laughs] وصدّقني، إنه أجمل شعورٍ على الإطلاق!"
 )
 SCRIPT_PATH = ROOT / "budgetly-calculator-reel/assets/audio/badr-audition-script.txt"
 ORIGINAL_TEXT = SCRIPT_PATH.read_text(encoding="utf-8").splitlines()[0].strip()
@@ -67,6 +70,7 @@ ORIGINAL_TEXT = SCRIPT_PATH.read_text(encoding="utf-8").splitlines()[0].strip()
 GENERATION_TEXT = "وَاش كَتَبِيع بْزَاف، وَلَكِن بَاقِي مَا عَارْفَش شْحَال كِيبْقَى لِيك فَالْأَخِير؟"
 
 report = {
+    "variant": "synthetic Arabic male reference; edge-silence trim and uniform tempo only if required",
     "purpose": "One-line technical audition only; not inserted into the reel and not approved for publication.",
     "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     "approval": "pending-human-Moroccan-listening",
@@ -94,7 +98,7 @@ report = {
         "captionSource": f"https://huggingface.co/{AUDAR_MODEL_ID}/blob/{AUDAR_MODEL_REVISION}/README.md#voice-gallery",
         "publishedCaption": REFERENCE_CAPTION_WITH_TAGS,
         "spokenTranscript": REFERENCE_TEXT,
-        "transcriptNote": "Removed only the inline [excited] control tag; the model card says tags are highlighted, not spoken.",
+        "transcriptNote": "Removed only inline expression control tags; the model card says tags are highlighted, not spoken. No words are cut or reordered.",
     },
     "script": {
         "source": str(SCRIPT_PATH.relative_to(ROOT)),
@@ -161,6 +165,67 @@ def probe(path: Path) -> dict:
     }
 
 
+def caption_without_tags(caption: str) -> str:
+    """Remove only bracketed control tags and normalize the surrounding spaces."""
+    return " ".join(re.sub(r"\s*\[[^\]]+\]\s*", " ", caption).split())
+
+
+def prepare_reference(source: Path) -> Path:
+    """Fit the reference without internal cuts or any transcript change."""
+    source_probe = probe(source)
+    report["reference"]["sourceProbe"] = source_probe
+    report["reference"]["processing"] = []
+    current = source
+    if source_probe["durationSeconds"] > 8.05:
+        samples, rate = sf.read(str(source), always_2d=True, dtype="float64")
+        mono = samples.mean(axis=1)
+        peak = float(np.max(np.abs(mono))) if mono.size else 0.0
+        threshold = max(peak * (10 ** (-50 / 20)), 1e-5)
+        active = np.flatnonzero(np.abs(mono) > threshold)
+        if not active.size:
+            raise RuntimeError("Reference contains no samples above the edge-silence threshold")
+        start = max(0, int(active[0]) - round(0.05 * rate))
+        end = min(len(mono), int(active[-1]) + round(0.08 * rate) + 1)
+        trimmed = WORK / f"reference-{VARIANT}-edge-trimmed.wav"
+        sf.write(str(trimmed), mono[start:end], rate, subtype="PCM_16")
+        report["reference"]["processing"].append({
+            "operation": "trim-only-edge-silence",
+            "thresholdRelativeDb": -50,
+            "startSeconds": start / rate,
+            "endSeconds": end / rate,
+            "leadingPadSeconds": 0.05,
+            "trailingPadSeconds": 0.08,
+            "internalCuts": 0,
+        })
+        current = trimmed
+
+    current_probe = probe(current)
+    if current_probe["durationSeconds"] > 8.05:
+        target_duration = 7.8
+        tempo = current_probe["durationSeconds"] / target_duration
+        if tempo > 1.35:
+            raise RuntimeError(f"Reference would require extreme tempo ratio {tempo:.3f}; refusing the audition")
+        adjusted = WORK / f"reference-{VARIANT}-uniform-tempo.wav"
+        subprocess.run([
+            "ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(current),
+            "-af", f"atempo={tempo:.8f},aresample=24000", "-ac", "1", "-c:a", "pcm_s16le", str(adjusted),
+        ], check=True)
+        report["reference"]["processing"].append({
+            "operation": "uniform-tempo-whole-file",
+            "atempo": tempo,
+            "targetDurationSeconds": target_duration,
+            "internalCuts": 0,
+            "pitchShift": "none (FFmpeg atempo)",
+            "transcriptChanged": False,
+        })
+        current = adjusted
+
+    final_probe = probe(current)
+    report["reference"]["probe"] = final_probe
+    report["reference"]["processedSha256"] = final_probe["sha256"]
+    return current
+
+
 def download_url(url: str, destination: Path) -> None:
     request = urllib.request.Request(url, headers={"User-Agent": "Budgetly-Audition/1.0"})
     with urllib.request.urlopen(request, timeout=60) as response, destination.open("wb") as handle:
@@ -224,7 +289,11 @@ def run_asr(audio: Path) -> dict:
 def main() -> None:
     if strip_marks(GENERATION_TEXT) != ORIGINAL_TEXT:
         raise RuntimeError("Pronunciation-marked audition text does not preserve the preferred script exactly")
+    if caption_without_tags(REFERENCE_CAPTION_WITH_TAGS) != REFERENCE_TEXT:
+        raise RuntimeError("Reference transcript differs from the official caption after control-tag removal")
     report["checks"]["pronunciationMarksPreserveScript"] = True
+    report["checks"]["referenceCaptionMatchesTranscriptAfterTagRemoval"] = True
+    report["reference"]["removedControlTags"] = re.findall(r"\[[^\]]+\]", REFERENCE_CAPTION_WITH_TAGS)
     save_report()
 
     print("Downloading the pinned synthetic Audar gallery reference...", flush=True)
@@ -237,11 +306,11 @@ def main() -> None:
     actual_hash = sha256(reference)
     if actual_hash != REFERENCE_SHA256:
         raise RuntimeError(f"Reference hash mismatch: expected {REFERENCE_SHA256}, got {actual_hash}")
-    reference_probe = probe(reference)
-    report["reference"]["probe"] = reference_probe
     report["reference"]["sha256Verified"] = True
+    reference = prepare_reference(reference)
+    reference_probe = report["reference"]["probe"]
     if not 5.0 <= reference_probe["durationSeconds"] <= 8.05:
-        raise RuntimeError(f"Reference duration {reference_probe['durationSeconds']} is outside the audition's 5-8.05 s bounds")
+        raise RuntimeError(f"Prepared reference duration {reference_probe['durationSeconds']} is outside the audition's 5-8.05 s bounds")
     save_report()
 
     # Preserve license/provenance notices with the candidate.  The reference
@@ -260,7 +329,8 @@ def main() -> None:
 - SILMA model documentation: `{SILMA_MODEL_ID}` at `{SILMA_MODEL_REVISION}` (Apache-2.0). The hosted app does not pin that model revision internally.
 - Reference: `{AUDAR_MODEL_ID}` / `{REFERENCE_FILE}` at `{AUDAR_MODEL_REVISION}`; SHA-256 `{REFERENCE_SHA256}`.
 - Audar describes `demo_male_1` as a synthetic interpolated male voice that does not replicate or resemble a real individual and says gallery voices are free to use.
-- The reference transcript is the official gallery caption with only the non-spoken `[excited]` control tag removed.
+- The reference transcript equals the official gallery caption after removing only non-spoken inline expression control tags; no words are cut or reordered.
+- Reference preparation is limited to edge-silence trimming and, if needed, uniform whole-file tempo adjustment to meet SILMA's limit. Exact operations and hashes are in the adjacent QA report; this is a modification notice, not an AudarAI endorsement.
 - AudarAI Open License v1.0 permits commercial Outputs without a revenue cap; a license copy is included beside this notice. Third-party rights and applicable law still apply.
 - No NeuCodec weights, gated model, real-person reference, account, API key, or access-control bypass was used.
 - Automated ASR/signal checks do not establish Moroccan accent, wording quality, or listening approval.
@@ -268,7 +338,7 @@ def main() -> None:
 Source: {report['reference']['captionSource']}
 License: {report['reference']['licenseUrl']}
 """
-    (OUTPUT / "RIGHTS.md").write_text(rights, encoding="utf-8")
+    RIGHTS_PATH.write_text(rights, encoding="utf-8")
 
     print("Calling the official public SILMA Gradio endpoint anonymously...", flush=True)
     client = Client(SPACE_ID, verbose=True)
@@ -281,7 +351,7 @@ License: {report['reference']['licenseUrl']}
     report["checks"]["hostedRequestCompleted"] = True
     save_report()
 
-    candidate = OUTPUT / "silma-darija-line-01.wav"
+    candidate = OUTPUT / f"{CANDIDATE_STEM}.wav"
     if isinstance(result, dict):
         local_path = result.get("path")
         url = result.get("url")
@@ -305,7 +375,7 @@ License: {report['reference']['licenseUrl']}
 
     subprocess.run([
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(candidate),
-        "-c:a", "libmp3lame", "-b:a", "192k", str(OUTPUT / "silma-darija-line-01.mp3"),
+        "-c:a", "libmp3lame", "-b:a", "192k", str(OUTPUT / f"{CANDIDATE_STEM}.mp3"),
     ], check=True)
 
     silence = subprocess.run([
