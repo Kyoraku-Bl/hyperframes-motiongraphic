@@ -133,7 +133,21 @@
     "nonSilentAudio": true,
     "finiteSamples": true,
     "signalWarnings": [],
-    "silenceAnalysis": "[aist#0:0/pcm_s16le @ 0x55e0761d9500] Guessed Channel Layout: mono\nInput #0, wav, from '/home/runner/work/hyperframes-motiongraphic/hyperframes-motiongraphic/darija-audition-output/silma-darija-line-01-local-arref.wav':\n  Duration: 00:00:04.28, bitrate: 384 kb/s\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, mono, s16, 384 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))\nPress [q] to stop, [?] for help\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf62.3.100\n  Stream #0:0: Audio: pcm_s16le, 24000 Hz, mono, s16, 384 kb/s\n    Metadata:\n      encoder         : Lavc62.11.100 pcm_s16le\n[out#0/null @ 0x55e0761e58c0] video:0KiB audio:201KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:04.27 bitrate=N/A speed=4.12e+03x elapsed=0:00:00.00    \n"
+    "silenceAnalysis": "[aist#0:0/pcm_s16le @ 0x55df6ba7e500] Guessed Channel Layout: mono\nInput #0, wav, from '/home/runner/work/hyperframes-motiongraphic/hyperframes-motiongraphic/darija-audition-output/silma-darija-line-01-local-arref.wav':\n  Duration: 00:00:04.28, bitrate: 384 kb/s\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, mono, s16, 384 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))\nPress [q] to stop, [?] for help\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf62.3.100\n  Stream #0:0: Audio: pcm_s16le, 24000 Hz, mono, s16, 384 kb/s\n    Metadata:\n      encoder         : Lavc62.11.100 pcm_s16le\n[out#0/null @ 0x55df6ba8a8c0] video:0KiB audio:201KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:04.27 bitrate=N/A speed=3.43e+03x elapsed=0:00:00.00    \n",
+    "loudnessAnalysis": {
+      "input_i": "-19.09",
+      "input_tp": "-2.61",
+      "input_lra": "1.00",
+      "input_thresh": "-29.09",
+      "output_i": "-16.44",
+      "output_tp": "-1.50",
+      "output_lra": "0.70",
+      "output_thresh": "-26.44",
+      "normalization_type": "dynamic",
+      "target_offset": "0.44"
+    },
+    "loudnessRawLog": "[aist#0:0/pcm_s16le @ 0x55ed87f85500] Guessed Channel Layout: mono\nInput #0, wav, from '/home/runner/work/hyperframes-motiongraphic/hyperframes-motiongraphic/darija-audition-output/silma-darija-line-01-local-arref.wav':\n  Duration: 00:00:04.28, bitrate: 384 kb/s\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 24000 Hz, mono, s16, 384 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))\nPress [q] to stop, [?] for help\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf62.3.100\n  Stream #0:0: Audio: pcm_s16le, 192000 Hz, mono, s16, 3072 kb/s\n    Metadata:\n      encoder         : Lavc62.11.100 pcm_s16le\n[Parsed_loudnorm_0 @ 0x7fd020002140] \n{\n\t\"input_i\" : \"-19.09\",\n\t\"input_tp\" : \"-2.61\",\n\t\"input_lra\" : \"1.00\",\n\t\"input_thresh\" : \"-29.09\",\n\t\"output_i\" : \"-16.44\",\n\t\"output_tp\" : \"-1.50\",\n\t\"output_lra\" : \"0.70\",\n\t\"output_thresh\" : \"-26.44\",\n\t\"normalization_type\" : \"dynamic\",\n\t\"target_offset\" : \"0.44\"\n}\n[out#0/null @ 0x55ed87f918c0] video:0KiB audio:1604KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:04.30 bitrate=N/A speed=90.8x elapsed=0:00:00.04    \n",
+    "asrDetectedSpeech": true
   },
   "inference": {
     "device": "cpu",
@@ -175,6 +189,106 @@
       "sha256": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8"
     }
   },
-  "fatal": "JSONDecodeError('Extra data: line 13 column 1 (char 263)')",
-  "technicalQaCompleted": false
+  "technicalQaCompleted": true,
+  "qaRecovery": {
+    "reason": "Fix FFmpeg loudness-log parsing and complete QA without resynthesis",
+    "previousFatal": "JSONDecodeError('Extra data: line 13 column 1 (char 263)')",
+    "candidateSha256Verified": true,
+    "scriptUnchanged": true,
+    "synthesisRepeated": false,
+    "startedAt": "2026-12-19T16:03:34Z",
+    "completedAt": "2026-12-19T16:03:54Z"
+  },
+  "asr": {
+    "model": "faster-whisper turbo",
+    "language": "ar",
+    "languageProbability": 1,
+    "duration": 4.2781875,
+    "initialPromptUsed": false,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 4.06,
+        "text": " واشك تبع بزاف ولكن باقي ما عرفش حال كيبقى ليك فالأخير.",
+        "avgLogprob": -0.14636138454079628,
+        "noSpeechProb": 3.0509754445073867e-11,
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.34,
+            "word": " واشك",
+            "probability": 0.8862833778063456
+          },
+          {
+            "start": 0.34,
+            "end": 0.66,
+            "word": " تبع",
+            "probability": 0.8329524795214335
+          },
+          {
+            "start": 0.66,
+            "end": 1.16,
+            "word": " بزاف",
+            "probability": 0.9295783440272013
+          },
+          {
+            "start": 1.16,
+            "end": 1.7,
+            "word": " ولكن",
+            "probability": 0.789920300245285
+          },
+          {
+            "start": 1.7,
+            "end": 2.02,
+            "word": " باقي",
+            "probability": 0.9943337639172872
+          },
+          {
+            "start": 2.02,
+            "end": 2.18,
+            "word": " ما",
+            "probability": 0.7696778178215027
+          },
+          {
+            "start": 2.18,
+            "end": 2.54,
+            "word": " عرفش",
+            "probability": 0.8526323437690735
+          },
+          {
+            "start": 2.54,
+            "end": 2.8,
+            "word": " حال",
+            "probability": 0.994777500629425
+          },
+          {
+            "start": 2.8,
+            "end": 3.26,
+            "word": " كيبقى",
+            "probability": 0.8466113805770874
+          },
+          {
+            "start": 3.26,
+            "end": 3.52,
+            "word": " ليك",
+            "probability": 0.912982702255249
+          },
+          {
+            "start": 3.52,
+            "end": 4.06,
+            "word": " فالأخير.",
+            "probability": 0.9731843590736389
+          }
+        ]
+      }
+    ],
+    "recognizedText": "واشك تبع بزاف ولكن باقي ما عرفش حال كيبقى ليك فالأخير.",
+    "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+    "characterSimilarity": 0.9369369369369369,
+    "wordErrorRate": 0.5454545454545454,
+    "wordCount": 11,
+    "interpretationLimit": "ASR similarity is not accent validation, listening approval, or linguistic certification."
+  },
+  "finishedAt": "2026-12-19T16:03:54Z"
 }
