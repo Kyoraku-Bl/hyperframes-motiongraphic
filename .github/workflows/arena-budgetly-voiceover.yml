@@ -1,0 +1,57 @@
+name: Arena Budgetly Voiceover
+
+on:
+  push:
+    branches:
+      - arena/0189984c-hyperframes-motiongraphic
+    paths:
+      - .github/workflows/arena-budgetly-voiceover.yml
+      - scripts/arena-budgetly-voiceover.mjs
+      - budgetly-calculator-reel/assets/audio/badr-audition-script.txt
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arena-budgetly-voiceover
+  cancel-in-progress: false
+
+jobs:
+  voiceover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out voiceover inputs
+        uses: actions/checkout@v4
+        with:
+          ref: arena/0189984c-hyperframes-motiongraphic
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install browser automation
+        run: |
+          mkdir -p .voice-runner
+          cp scripts/arena-budgetly-voiceover.mjs .voice-runner/voiceover.mjs
+          cp budgetly-calculator-reel/assets/audio/badr-audition-script.txt .voice-runner/script.txt
+          npm install --prefix .voice-runner playwright
+          cd .voice-runner && npx playwright install --with-deps chromium
+
+      - name: Install audio tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Try public Moroccan voiceover routes
+        working-directory: .voice-runner
+        run: node voiceover.mjs
+
+      - name: Publish voiceover diagnostics and audio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: budgetly-voiceover-output
+          path: .voice-runner/voiceover-output/
+          if-no-files-found: warn
+          retention-days: 14
