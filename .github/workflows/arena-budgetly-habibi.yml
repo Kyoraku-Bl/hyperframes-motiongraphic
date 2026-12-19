@@ -1,0 +1,72 @@
+name: Arena Budgetly Habibi Voiceover
+
+on:
+  push:
+    branches:
+      - arena/0189984c-hyperframes-motiongraphic
+    paths:
+      - .github/workflows/arena-budgetly-habibi.yml
+      - scripts/arena-budgetly-habibi.mjs
+      - budgetly-calculator-reel/assets/audio/badr-audition-script.txt
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arena-budgetly-habibi
+  cancel-in-progress: false
+
+jobs:
+  habibi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Check out voiceover inputs
+        uses: actions/checkout@v4
+        with:
+          ref: arena/0189984c-hyperframes-motiongraphic
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install browser and audio tools
+        run: |
+          mkdir -p .habibi-runner
+          cp scripts/arena-budgetly-habibi.mjs .habibi-runner/habibi.mjs
+          cp budgetly-calculator-reel/assets/audio/badr-audition-script.txt .habibi-runner/script.txt
+          curl -fL --retry 3 https://raw.githubusercontent.com/SWivid/Habibi-TTS/main/src/habibi_tts/assets/MAR.mp3 -o .habibi-runner/MAR.mp3
+          npm install --prefix .habibi-runner playwright
+          cd .habibi-runner && npx playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Synthesize Moroccan narration with public Habibi demo
+        working-directory: .habibi-runner
+        run: node habibi.mjs
+
+      - name: Publish generated WAVs through Git for sandbox retrieval
+        if: always()
+        run: |
+          if [ -d .habibi-runner/habibi-output ]; then
+            rm -rf voiceover-output
+            cp -r .habibi-runner/habibi-output voiceover-output
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add voiceover-output
+            if ! git diff --cached --quiet; then
+              git commit -m "[skip ci] chore: publish temporary Habibi narration"
+              git push origin HEAD:arena/0189984c-hyperframes-motiongraphic
+            fi
+          fi
+
+      - name: Upload voiceover diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: budgetly-habibi-output
+          path: .habibi-runner/habibi-output/
+          if-no-files-found: warn
+          retention-days: 14
