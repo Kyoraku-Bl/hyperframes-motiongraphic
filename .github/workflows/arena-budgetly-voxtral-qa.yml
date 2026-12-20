@@ -39,9 +39,9 @@ jobs:
       ORT_DISABLE_TELEMETRY: '1'
       TOKENIZERS_PARALLELISM: 'false'
       PYTHONUNBUFFERED: '1'
-      VOXTRAL_MODEL_DIR: ${{ runner.temp }}/voxtral-model
-      VOXTRAL_SMOKE_MODEL_DIR: ${{ runner.temp }}/voxtral-smoke-model
-      VOXTRAL_RUNTIME_DIR: ${{ runner.temp }}/voxtral-runtime
+      VOXTRAL_MODEL_DIR: ${{ github.workspace }}/.arena/voxtral-model
+      VOXTRAL_SMOKE_MODEL_DIR: ${{ github.workspace }}/.arena/voxtral-smoke-model
+      VOXTRAL_RUNTIME_DIR: ${{ github.workspace }}/.arena/voxtral-runtime
     steps:
       - name: Check out pinned audition inputs
         uses: actions/checkout@v4
