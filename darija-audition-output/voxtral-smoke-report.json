@@ -1,0 +1,109 @@
+{
+  "purpose": "Transformers.js/Voxtral ONNX geometry smoke test only; random weights and output tokens have no linguistic value.",
+  "fixture": "onnx-internal-testing/tiny-random-VoxtralRealtimeForConditionalGeneration",
+  "revision": "cb79c8896184e5b5ebf5eb2e9cf4fe84a96e442b",
+  "status": "passed",
+  "approval": "not-applicable-random-fixture",
+  "downloads": {
+    "repo": "onnx-internal-testing/tiny-random-VoxtralRealtimeForConditionalGeneration",
+    "revision": "cb79c8896184e5b5ebf5eb2e9cf4fe84a96e442b",
+    "anonymous": true,
+    "files": [
+      {
+        "path": "config.json",
+        "bytes": 1922,
+        "sha256": "5e7e2984103dbdb57bc6f37169e44d055500f29b77dc548d7389b53a26d8d052"
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 199,
+        "sha256": "e140461e5fd91ee9a659713b11692aed48d716312d9625e5373c3d1fabe03791"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "bytes": 335,
+        "sha256": "4e59830600a4066bcd9f5c2262c8c844ff22dfaec687241ba965c9f2845d0e39"
+      },
+      {
+        "path": "processor_config.json",
+        "bytes": 384,
+        "sha256": "5fbc4247e0b3b72c1b501b872c4fd6432b1f0fcc1939dcdf1fa5142c6d2ce070"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 178274,
+        "sha256": "7112ad87c0735d90a83d41a0c2e50f5105de38c85a378670e6e5d483eb5ae0ef"
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 12603033,
+        "sha256": "fb02164f7d690cd69691afbd73d346288005eaf15dc225a1084997b0a7517a23"
+      },
+      {
+        "path": "tekken.json",
+        "bytes": 14910348,
+        "sha256": "8434af1d39eba99f0ef46cf1450bf1a63fa941a26933a1ef5dbbf4adf0d00e44"
+      },
+      {
+        "path": "onnx/audio_encoder.onnx",
+        "bytes": 33450,
+        "sha256": "c3e353131c939a43ebf096ba1d1c6bd1bb0ed305cff1ff5aa0d965b476d345c0"
+      },
+      {
+        "path": "onnx/audio_encoder.onnx_data",
+        "bytes": 1474560,
+        "sha256": "d8ddfcda815049c9c3212fc41d6d3d93a3b8f8251b66a82d0f0e5b1b0cc79173"
+      },
+      {
+        "path": "onnx/decoder_model_merged.onnx",
+        "bytes": 22919,
+        "sha256": "50266c4481e65673eb53ed2fdbe5ab291a63553022b9b277c642220e4fd4dd60"
+      },
+      {
+        "path": "onnx/decoder_model_merged.onnx_data",
+        "bytes": 42139648,
+        "sha256": "fa2a00074bee5dae1fbc540a103ec91388261efd5f338e4ee679047ea0f6741b"
+      },
+      {
+        "path": "onnx/embed_tokens.onnx",
+        "bytes": 430,
+        "sha256": "cdc76816184b3d883cb3e0e12cf5ac7330184f25477d79c19bf3719d66424e30"
+      },
+      {
+        "path": "onnx/embed_tokens.onnx_data",
+        "bytes": 33554432,
+        "sha256": "3d690b2b1766e3c97f60c388849de457859720c40d4a11bcf68e2b2663de8712"
+      }
+    ]
+  },
+  "promptLength": 39,
+  "plannedChunkTokens": [
+    39,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "plannedAudioTokens": 44,
+  "maxNewTokens": 6,
+  "generatedTokens": 6,
+  "decoderCalls": 6,
+  "actualChunkTokens": [
+    39,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "actualAudioTokens": 44,
+  "audioLessDecoderCalls": 0,
+  "checks": {
+    "documentedGeometry": true,
+    "actualGeometryMatches": true,
+    "generatedTokenCountMatches": true,
+    "decoderCallCountMatches": true,
+    "noAudioLessDecoderCall": true
+  }
+}

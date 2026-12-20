@@ -43,3 +43,22 @@ The local Arabic-reference result is cleaner by these automated metrics, but bot
 ## Required before any reel work
 
 A qualified Moroccan listener must approve the actual audio for accent, intelligibility, wording, and naturalness. Only after that approval should ASR alignment, slot fitting, mix, caption regeneration, composition checks, render, and publication verification begin.
+
+<!-- VOXTRAL_QA_START -->
+## Independent Voxtral Arabic ASR — unapproved
+
+Hosted run: `50652913327`. Runtime/geometry checks passed for 2/2 candidates; candidate WAV hashes unchanged: **yes**.
+
+Model: `onnx-community/Voxtral-Mini-4B-Realtime-Arabic-ONNX` at `f98e5c0c17f3d0cf706f9d43d70d1c6579830cf8`, q4 CPU, greedy decoding, with an audio-backed generation limit and encoder/decoder instrumentation.
+
+| Candidate | Raw Voxtral transcript | Existing generic WER | Mistral-normalized WER | Mistral-normalized CER |
+|---|---|---:|---:|---:|
+| `silma-darija-line-01.wav` | واش كتب ياباك باقي ما عارف اشحال كيبقى ليك فالاخير؟ | 0.5455 | 0.4167 | 0.1930 |
+| `silma-darija-line-01-local-arref.wav` | واش كتبيع بزاف ولكن باقي ما عارف شحال كيبقى ليك فالأخير | 0.0909 | 0.0833 | 0.0175 |
+
+The generic WER uses the same punctuation-safe version-2 normalization as the earlier Whisper results. Mistral-normalized WER/CER use the official `normalize_arabic_asr` policy at model revision `9c6bfcd47a6c5f8937270b8c56f5ceecda8942ef`; its clitic and alias rules can change token boundaries, so the columns are not interchangeable.
+
+**Provenance limit:** this ONNX conversion predates the official model's December 1 streaming-left-padding configuration fix. Transformers.js applies its own single 32-token left pad. This is independent ASR evidence, not the latest official checkpoint and not a linguistic certification.
+
+ASR wording errors can come from either synthesis or recognition. Similarity/WER/CER does not establish Moroccan accent, naturalness, exact spoken wording, commercial usability, or listening approval. Approval remains **pending human Moroccan listening**; no reel insertion, alignment, mix, caption regeneration, render, or publication is authorized.
+<!-- VOXTRAL_QA_END -->

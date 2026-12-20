@@ -1,0 +1,1723 @@
+{
+  "purpose": "Independent Darija-aware ASR QA of existing one-line auditions only; no synthesis or reel work.",
+  "approval": "pending-human-Moroccan-listening",
+  "reelWorkAuthorized": false,
+  "technicalQaCompleted": true,
+  "status": "completed-unapproved",
+  "createdAt": "2026-12-20T16:54:55Z",
+  "run": {
+    "githubRunId": "50652913327",
+    "githubRunAttempt": "1",
+    "githubSha": "fb97ba60d29235ae9430bbd2a7bf4d2ab0a533b2"
+  },
+  "asrModel": {
+    "id": "onnx-community/Voxtral-Mini-4B-Realtime-Arabic-ONNX",
+    "revision": "f98e5c0c17f3d0cf706f9d43d70d1c6579830cf8",
+    "dtype": "q4",
+    "device": "cpu",
+    "license": "Apache-2.0 according to the pinned model card",
+    "gated": false,
+    "anonymousDownload": true,
+    "provenanceLimit": "The ONNX conversion predates the official model's 2026-12-01 streaming_n_left_pad_tokens fix. Transformers.js applies its own single 32-token left pad; this is not represented as the latest official checkpoint.",
+    "officialBaseModel": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
+    "officialLatestInspectedRevision": "9c6bfcd47a6c5f8937270b8c56f5ceecda8942ef"
+  },
+  "candidateInputs": [
+    {
+      "file": "silma-darija-line-01.wav",
+      "sha256": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423",
+      "sourceReport": "audition-report.json",
+      "actualSha256": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423",
+      "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+      "verified": true
+    },
+    {
+      "file": "silma-darija-line-01-local-arref.wav",
+      "sha256": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8",
+      "sourceReport": "audition-local-arref-report.json",
+      "actualSha256": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8",
+      "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+      "verified": true
+    }
+  ],
+  "script": {
+    "path": "budgetly-calculator-reel/assets/audio/badr-audition-script.txt",
+    "sha256": "be42465dd34ac08164052154fde1fc8eda35af4bbc6ee1fb651566ceb989d824",
+    "characters": 513,
+    "words": 82,
+    "lines": 10,
+    "expectedLine": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟"
+  },
+  "downloads": [
+    {
+      "path": "config.json",
+      "bytes": 2022,
+      "hashKind": "git-blob",
+      "expectedHash": "75dd37cfd62f7eb328ce034d6c235399691bcae8",
+      "actualHash": "75dd37cfd62f7eb328ce034d6c235399691bcae8",
+      "verified": true
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 216,
+      "hashKind": "git-blob",
+      "expectedHash": "d9e21d769871106d5c7457ae79942f13e90f26a6",
+      "actualHash": "d9e21d769871106d5c7457ae79942f13e90f26a6",
+      "verified": true
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 335,
+      "hashKind": "git-blob",
+      "expectedHash": "9a698cb32c667a00526cf6703806a57f716cc29e",
+      "actualHash": "9a698cb32c667a00526cf6703806a57f716cc29e",
+      "verified": true
+    },
+    {
+      "path": "processor_config.json",
+      "bytes": 384,
+      "hashKind": "git-blob",
+      "expectedHash": "806b2e13fc82235ad644cf89e351d5632c196a34",
+      "actualHash": "806b2e13fc82235ad644cf89e351d5632c196a34",
+      "verified": true
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 178304,
+      "hashKind": "git-blob",
+      "expectedHash": "8e86b1497d4fd06de1cdee1cf7229284d40dfd77",
+      "actualHash": "8e86b1497d4fd06de1cdee1cf7229284d40dfd77",
+      "verified": true
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 12603093,
+      "hashKind": "sha256",
+      "expectedHash": "ee1160efb177f09f86c3c31b94761ab797776d108eb2f4aa8c26ec604368e177",
+      "actualHash": "ee1160efb177f09f86c3c31b94761ab797776d108eb2f4aa8c26ec604368e177",
+      "verified": true
+    },
+    {
+      "path": "tekken.json",
+      "bytes": 12867460,
+      "hashKind": "sha256",
+      "expectedHash": "2a88a9b8fdbb6d1c65de7a0539a7f8f00ffb8d9e9d630b1c19c852dac48375bc",
+      "actualHash": "2a88a9b8fdbb6d1c65de7a0539a7f8f00ffb8d9e9d630b1c19c852dac48375bc",
+      "verified": true
+    },
+    {
+      "path": "onnx/audio_encoder_q4.onnx",
+      "bytes": 415778,
+      "hashKind": "sha256",
+      "expectedHash": "637c2c207b576f68e1c5b248745452cc44eb78623014cfdb2bebc3d7494b813b",
+      "actualHash": "637c2c207b576f68e1c5b248745452cc44eb78623014cfdb2bebc3d7494b813b",
+      "verified": true
+    },
+    {
+      "path": "onnx/audio_encoder_q4.onnx_data",
+      "bytes": 661142528,
+      "hashKind": "sha256",
+      "expectedHash": "ccc72b5b05700c8cfe882786d369119546548fb1e1cd43037593e6a2e225fb3d",
+      "actualHash": "ccc72b5b05700c8cfe882786d369119546548fb1e1cd43037593e6a2e225fb3d",
+      "verified": true
+    },
+    {
+      "path": "onnx/decoder_model_merged_q4.onnx",
+      "bytes": 290208,
+      "hashKind": "sha256",
+      "expectedHash": "86b16b9677b88d78d6a8a338120e588df696794cbd0bba9888d79ef359c5c555",
+      "actualHash": "86b16b9677b88d78d6a8a338120e588df696794cbd0bba9888d79ef359c5c555",
+      "verified": true
+    },
+    {
+      "path": "onnx/decoder_model_merged_q4.onnx_data",
+      "bytes": 2006732800,
+      "hashKind": "sha256",
+      "expectedHash": "d09b25574c4476f94baff870b8992340d64e2151bed7639719ed2c93aad10628",
+      "actualHash": "d09b25574c4476f94baff870b8992340d64e2151bed7639719ed2c93aad10628",
+      "verified": true
+    },
+    {
+      "path": "onnx/decoder_model_merged_q4.onnx_data_1",
+      "bytes": 257949696,
+      "hashKind": "sha256",
+      "expectedHash": "61ac1b2244519386512f3afcfcabc3dfa58027ce77874735734003554a2a0c46",
+      "actualHash": "61ac1b2244519386512f3afcfcabc3dfa58027ce77874735734003554a2a0c46",
+      "verified": true
+    },
+    {
+      "path": "onnx/embed_tokens_q4.onnx",
+      "bytes": 857,
+      "hashKind": "sha256",
+      "expectedHash": "202fb30fc3b9fd508f80ad63e6040fc38b774a75a5a3c114f27a0f910f69a915",
+      "actualHash": "202fb30fc3b9fd508f80ad63e6040fc38b774a75a5a3c114f27a0f910f69a915",
+      "verified": true
+    },
+    {
+      "path": "onnx/embed_tokens_q4.onnx_data",
+      "bytes": 257949696,
+      "hashKind": "sha256",
+      "expectedHash": "61ac1b2244519386512f3afcfcabc3dfa58027ce77874735734003554a2a0c46",
+      "actualHash": "61ac1b2244519386512f3afcfcabc3dfa58027ce77874735734003554a2a0c46",
+      "verified": true
+    }
+  ],
+  "resources": {
+    "requiredModelBytes": 3210154844,
+    "freeDiskBytes": 87092555776,
+    "totalRamBytes": 16759398400,
+    "minimumRamBytes": 12000000000
+  },
+  "normalization": {
+    "id": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
+    "revision": "9c6bfcd47a6c5f8937270b8c56f5ceecda8942ef",
+    "file": "normalization.py",
+    "path": "normalization.py",
+    "bytes": 21467,
+    "hashKind": "git-blob",
+    "expectedHash": "e6ea03e6b2c50edb198ccaba12c67c74082cefeb",
+    "actualHash": "e6ea03e6b2c50edb198ccaba12c67c74082cefeb",
+    "verified": true
+  },
+  "downloadCompletedAt": "2026-12-20T16:55:23Z",
+  "runtime": {
+    "transformersJs": "4.3.2",
+    "onnxRuntimeNode": "1.30.0",
+    "device": "cpu",
+    "dtype": "q4",
+    "intraOpNumThreads": 4,
+    "interOpNumThreads": 1,
+    "remoteModelsAllowed": false,
+    "knownIssue": "https://github.com/huggingface/transformers.js/issues/1794",
+    "sessions": {
+      "embed_tokens": {
+        "dtype": "q4",
+        "device": "cpu",
+        "inputNames": [
+          "input_ids"
+        ],
+        "outputNames": [
+          "inputs_embeds"
+        ]
+      },
+      "decoder_model_merged": {
+        "dtype": "q4",
+        "device": "cpu",
+        "inputNames": [
+          "inputs_embeds",
+          "attention_mask",
+          "past_key_values.0.key",
+          "past_key_values.0.value",
+          "past_key_values.1.key",
+          "past_key_values.1.value",
+          "past_key_values.2.key",
+          "past_key_values.2.value",
+          "past_key_values.3.key",
+          "past_key_values.3.value",
+          "past_key_values.4.key",
+          "past_key_values.4.value",
+          "past_key_values.5.key",
+          "past_key_values.5.value",
+          "past_key_values.6.key",
+          "past_key_values.6.value",
+          "past_key_values.7.key",
+          "past_key_values.7.value",
+          "past_key_values.8.key",
+          "past_key_values.8.value",
+          "past_key_values.9.key",
+          "past_key_values.9.value",
+          "past_key_values.10.key",
+          "past_key_values.10.value",
+          "past_key_values.11.key",
+          "past_key_values.11.value",
+          "past_key_values.12.key",
+          "past_key_values.12.value",
+          "past_key_values.13.key",
+          "past_key_values.13.value",
+          "past_key_values.14.key",
+          "past_key_values.14.value",
+          "past_key_values.15.key",
+          "past_key_values.15.value",
+          "past_key_values.16.key",
+          "past_key_values.16.value",
+          "past_key_values.17.key",
+          "past_key_values.17.value",
+          "past_key_values.18.key",
+          "past_key_values.18.value",
+          "past_key_values.19.key",
+          "past_key_values.19.value",
+          "past_key_values.20.key",
+          "past_key_values.20.value",
+          "past_key_values.21.key",
+          "past_key_values.21.value",
+          "past_key_values.22.key",
+          "past_key_values.22.value",
+          "past_key_values.23.key",
+          "past_key_values.23.value",
+          "past_key_values.24.key",
+          "past_key_values.24.value",
+          "past_key_values.25.key",
+          "past_key_values.25.value"
+        ],
+        "outputNames": [
+          "logits",
+          "present.0.key",
+          "present.0.value",
+          "present.1.key",
+          "present.1.value",
+          "present.2.key",
+          "present.2.value",
+          "present.3.key",
+          "present.3.value",
+          "present.4.key",
+          "present.4.value",
+          "present.5.key",
+          "present.5.value",
+          "present.6.key",
+          "present.6.value",
+          "present.7.key",
+          "present.7.value",
+          "present.8.key",
+          "present.8.value",
+          "present.9.key",
+          "present.9.value",
+          "present.10.key",
+          "present.10.value",
+          "present.11.key",
+          "present.11.value",
+          "present.12.key",
+          "present.12.value",
+          "present.13.key",
+          "present.13.value",
+          "present.14.key",
+          "present.14.value",
+          "present.15.key",
+          "present.15.value",
+          "present.16.key",
+          "present.16.value",
+          "present.17.key",
+          "present.17.value",
+          "present.18.key",
+          "present.18.value",
+          "present.19.key",
+          "present.19.value",
+          "present.20.key",
+          "present.20.value",
+          "present.21.key",
+          "present.21.value",
+          "present.22.key",
+          "present.22.value",
+          "present.23.key",
+          "present.23.value",
+          "present.24.key",
+          "present.24.value",
+          "present.25.key",
+          "present.25.value"
+        ]
+      },
+      "audio_encoder": {
+        "dtype": "q4",
+        "device": "cpu",
+        "inputNames": [
+          "input_features",
+          "attention_mask",
+          "position_ids",
+          "past_padding_cache",
+          "past_key_values.0.key",
+          "past_key_values.0.value",
+          "past_key_values.1.key",
+          "past_key_values.1.value",
+          "past_key_values.2.key",
+          "past_key_values.2.value",
+          "past_key_values.3.key",
+          "past_key_values.3.value",
+          "past_key_values.4.key",
+          "past_key_values.4.value",
+          "past_key_values.5.key",
+          "past_key_values.5.value",
+          "past_key_values.6.key",
+          "past_key_values.6.value",
+          "past_key_values.7.key",
+          "past_key_values.7.value",
+          "past_key_values.8.key",
+          "past_key_values.8.value",
+          "past_key_values.9.key",
+          "past_key_values.9.value",
+          "past_key_values.10.key",
+          "past_key_values.10.value",
+          "past_key_values.11.key",
+          "past_key_values.11.value",
+          "past_key_values.12.key",
+          "past_key_values.12.value",
+          "past_key_values.13.key",
+          "past_key_values.13.value",
+          "past_key_values.14.key",
+          "past_key_values.14.value",
+          "past_key_values.15.key",
+          "past_key_values.15.value",
+          "past_key_values.16.key",
+          "past_key_values.16.value",
+          "past_key_values.17.key",
+          "past_key_values.17.value",
+          "past_key_values.18.key",
+          "past_key_values.18.value",
+          "past_key_values.19.key",
+          "past_key_values.19.value",
+          "past_key_values.20.key",
+          "past_key_values.20.value",
+          "past_key_values.21.key",
+          "past_key_values.21.value",
+          "past_key_values.22.key",
+          "past_key_values.22.value",
+          "past_key_values.23.key",
+          "past_key_values.23.value",
+          "past_key_values.24.key",
+          "past_key_values.24.value",
+          "past_key_values.25.key",
+          "past_key_values.25.value",
+          "past_key_values.26.key",
+          "past_key_values.26.value",
+          "past_key_values.27.key",
+          "past_key_values.27.value",
+          "past_key_values.28.key",
+          "past_key_values.28.value",
+          "past_key_values.29.key",
+          "past_key_values.29.value",
+          "past_key_values.30.key",
+          "past_key_values.30.value",
+          "past_key_values.31.key",
+          "past_key_values.31.value"
+        ],
+        "outputNames": [
+          "audio_embeds",
+          "present_padding_cache",
+          "present.0.key",
+          "present.0.value",
+          "present.1.key",
+          "present.1.value",
+          "present.2.key",
+          "present.2.value",
+          "present.3.key",
+          "present.3.value",
+          "present.4.key",
+          "present.4.value",
+          "present.5.key",
+          "present.5.value",
+          "present.6.key",
+          "present.6.value",
+          "present.7.key",
+          "present.7.value",
+          "present.8.key",
+          "present.8.value",
+          "present.9.key",
+          "present.9.value",
+          "present.10.key",
+          "present.10.value",
+          "present.11.key",
+          "present.11.value",
+          "present.12.key",
+          "present.12.value",
+          "present.13.key",
+          "present.13.value",
+          "present.14.key",
+          "present.14.value",
+          "present.15.key",
+          "present.15.value",
+          "present.16.key",
+          "present.16.value",
+          "present.17.key",
+          "present.17.value",
+          "present.18.key",
+          "present.18.value",
+          "present.19.key",
+          "present.19.value",
+          "present.20.key",
+          "present.20.value",
+          "present.21.key",
+          "present.21.value",
+          "present.22.key",
+          "present.22.value",
+          "present.23.key",
+          "present.23.value",
+          "present.24.key",
+          "present.24.value",
+          "present.25.key",
+          "present.25.value",
+          "present.26.key",
+          "present.26.value",
+          "present.27.key",
+          "present.27.value",
+          "present.28.key",
+          "present.28.value",
+          "present.29.key",
+          "present.29.value",
+          "present.30.key",
+          "present.30.value",
+          "present.31.key",
+          "present.31.value"
+        ]
+      }
+    }
+  },
+  "asr": [
+    {
+      "file": "silma-darija-line-01.wav",
+      "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+      "sha256Before": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423",
+      "input": {
+        "originalSamples": 63929,
+        "sampleRate": 16000,
+        "channels": 1,
+        "durationSeconds": 3.9955625,
+        "rightPadSamples": 21760,
+        "shortPaddingSamples": 0,
+        "paddedSamples": 85689,
+        "chunkCount": 60,
+        "chunks": [
+          {
+            "start": 0,
+            "end": 9000,
+            "first": true
+          },
+          {
+            "start": 8760,
+            "end": 10440,
+            "first": false
+          },
+          {
+            "start": 10040,
+            "end": 11720,
+            "first": false
+          },
+          {
+            "start": 11320,
+            "end": 13000,
+            "first": false
+          },
+          {
+            "start": 12600,
+            "end": 14280,
+            "first": false
+          },
+          {
+            "start": 13880,
+            "end": 15560,
+            "first": false
+          },
+          {
+            "start": 15160,
+            "end": 16840,
+            "first": false
+          },
+          {
+            "start": 16440,
+            "end": 18120,
+            "first": false
+          },
+          {
+            "start": 17720,
+            "end": 19400,
+            "first": false
+          },
+          {
+            "start": 19000,
+            "end": 20680,
+            "first": false
+          },
+          {
+            "start": 20280,
+            "end": 21960,
+            "first": false
+          },
+          {
+            "start": 21560,
+            "end": 23240,
+            "first": false
+          },
+          {
+            "start": 22840,
+            "end": 24520,
+            "first": false
+          },
+          {
+            "start": 24120,
+            "end": 25800,
+            "first": false
+          },
+          {
+            "start": 25400,
+            "end": 27080,
+            "first": false
+          },
+          {
+            "start": 26680,
+            "end": 28360,
+            "first": false
+          },
+          {
+            "start": 27960,
+            "end": 29640,
+            "first": false
+          },
+          {
+            "start": 29240,
+            "end": 30920,
+            "first": false
+          },
+          {
+            "start": 30520,
+            "end": 32200,
+            "first": false
+          },
+          {
+            "start": 31800,
+            "end": 33480,
+            "first": false
+          },
+          {
+            "start": 33080,
+            "end": 34760,
+            "first": false
+          },
+          {
+            "start": 34360,
+            "end": 36040,
+            "first": false
+          },
+          {
+            "start": 35640,
+            "end": 37320,
+            "first": false
+          },
+          {
+            "start": 36920,
+            "end": 38600,
+            "first": false
+          },
+          {
+            "start": 38200,
+            "end": 39880,
+            "first": false
+          },
+          {
+            "start": 39480,
+            "end": 41160,
+            "first": false
+          },
+          {
+            "start": 40760,
+            "end": 42440,
+            "first": false
+          },
+          {
+            "start": 42040,
+            "end": 43720,
+            "first": false
+          },
+          {
+            "start": 43320,
+            "end": 45000,
+            "first": false
+          },
+          {
+            "start": 44600,
+            "end": 46280,
+            "first": false
+          },
+          {
+            "start": 45880,
+            "end": 47560,
+            "first": false
+          },
+          {
+            "start": 47160,
+            "end": 48840,
+            "first": false
+          },
+          {
+            "start": 48440,
+            "end": 50120,
+            "first": false
+          },
+          {
+            "start": 49720,
+            "end": 51400,
+            "first": false
+          },
+          {
+            "start": 51000,
+            "end": 52680,
+            "first": false
+          },
+          {
+            "start": 52280,
+            "end": 53960,
+            "first": false
+          },
+          {
+            "start": 53560,
+            "end": 55240,
+            "first": false
+          },
+          {
+            "start": 54840,
+            "end": 56520,
+            "first": false
+          },
+          {
+            "start": 56120,
+            "end": 57800,
+            "first": false
+          },
+          {
+            "start": 57400,
+            "end": 59080,
+            "first": false
+          },
+          {
+            "start": 58680,
+            "end": 60360,
+            "first": false
+          },
+          {
+            "start": 59960,
+            "end": 61640,
+            "first": false
+          },
+          {
+            "start": 61240,
+            "end": 62920,
+            "first": false
+          },
+          {
+            "start": 62520,
+            "end": 64200,
+            "first": false
+          },
+          {
+            "start": 63800,
+            "end": 65480,
+            "first": false
+          },
+          {
+            "start": 65080,
+            "end": 66760,
+            "first": false
+          },
+          {
+            "start": 66360,
+            "end": 68040,
+            "first": false
+          },
+          {
+            "start": 67640,
+            "end": 69320,
+            "first": false
+          },
+          {
+            "start": 68920,
+            "end": 70600,
+            "first": false
+          },
+          {
+            "start": 70200,
+            "end": 71880,
+            "first": false
+          },
+          {
+            "start": 71480,
+            "end": 73160,
+            "first": false
+          },
+          {
+            "start": 72760,
+            "end": 74440,
+            "first": false
+          },
+          {
+            "start": 74040,
+            "end": 75720,
+            "first": false
+          },
+          {
+            "start": 75320,
+            "end": 77000,
+            "first": false
+          },
+          {
+            "start": 76600,
+            "end": 78280,
+            "first": false
+          },
+          {
+            "start": 77880,
+            "end": 79560,
+            "first": false
+          },
+          {
+            "start": 79160,
+            "end": 80840,
+            "first": false
+          },
+          {
+            "start": 80440,
+            "end": 82120,
+            "first": false
+          },
+          {
+            "start": 81720,
+            "end": 83400,
+            "first": false
+          },
+          {
+            "start": 83000,
+            "end": 84680,
+            "first": false
+          }
+        ]
+      },
+      "generation": {
+        "promptLength": 39,
+        "plannedChunkTokens": [
+          39,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "plannedAudioTokens": 98,
+        "maxNewTokens": 60,
+        "doSample": false,
+        "endOfAudioGuard": "Precomputed max_new_tokens stops after the last audio-backed position; encoder/decoder instrumentation must agree.",
+        "generatedTokens": 60,
+        "endedByEos": false,
+        "endedByAudioLimit": true,
+        "actualAudioTokens": 98
+      },
+      "counters": {
+        "encoderCalls": 60,
+        "decoderCalls": 60,
+        "actualChunkTokens": [
+          39,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "runtimeValid": true,
+      "generatedIds": [
+        32,
+        32,
+        32,
+        32,
+        33,
+        70462,
+        32,
+        32,
+        33,
+        27098,
+        32,
+        32,
+        32,
+        33,
+        1874,
+        2278,
+        7784,
+        32,
+        32,
+        33,
+        116471,
+        32,
+        33,
+        4192,
+        32,
+        32,
+        32,
+        32,
+        32,
+        33,
+        1711,
+        48542,
+        32,
+        32,
+        32,
+        33,
+        17713,
+        102372,
+        32,
+        32,
+        32,
+        33,
+        2046,
+        12986,
+        52813,
+        9711,
+        1559,
+        32,
+        32,
+        32,
+        33,
+        41363,
+        5660,
+        2304,
+        6944,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "rawDecodedText": " واش كتب ياباك باقي ما عارف اشحال كيبقى ليك فالاخير؟",
+      "recognizedText": "واش كتب ياباك باقي ما عارف اشحال كيبقى ليك فالاخير؟",
+      "checks": {
+        "candidateHashUnchanged": true,
+        "encoderDecoderCallCountsMatch": true,
+        "actualChunkGeometryMatches": true,
+        "noDecoderCallBeyondAudioLimit": true,
+        "audioConsumptionConsistent": true,
+        "nonEmptyTranscript": true
+      },
+      "sha256After": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423",
+      "candidateHashUnchanged": true,
+      "metrics": {
+        "genericVersion2": {
+          "normalizedExpectedText": "واش كتبيع بزاف ولكن باقي ما عارفش شحال كيبقى ليك فالأخير",
+          "normalizedRecognizedText": "واش كتب ياباك باقي ما عارف اشحال كيبقى ليك فالاخير",
+          "expectedWordTokens": [
+            "واش",
+            "كتبيع",
+            "بزاف",
+            "ولكن",
+            "باقي",
+            "ما",
+            "عارفش",
+            "شحال",
+            "كيبقى",
+            "ليك",
+            "فالأخير"
+          ],
+          "recognizedWordTokens": [
+            "واش",
+            "كتب",
+            "ياباك",
+            "باقي",
+            "ما",
+            "عارف",
+            "اشحال",
+            "كيبقى",
+            "ليك",
+            "فالاخير"
+          ],
+          "levenshteinDistance": 6,
+          "characterSimilarity": 0.8679245283018868,
+          "wordErrorRate": 0.5454545454545454,
+          "normalizedExactMatch": false
+        },
+        "mistralArabicNormalization": {
+          "normalizedExpectedText": "واش كتبيع بزاف ولكن باقي ما عارفش شحال كيبقا لك في الاخير",
+          "normalizedRecognizedText": "واش كتب ياباك باقي ما عارف اشحال كيبقا لك في الاخير",
+          "expectedWordTokens": [
+            "واش",
+            "كتبيع",
+            "بزاف",
+            "ولكن",
+            "باقي",
+            "ما",
+            "عارفش",
+            "شحال",
+            "كيبقا",
+            "لك",
+            "في",
+            "الاخير"
+          ],
+          "recognizedWordTokens": [
+            "واش",
+            "كتب",
+            "ياباك",
+            "باقي",
+            "ما",
+            "عارف",
+            "اشحال",
+            "كيبقا",
+            "لك",
+            "في",
+            "الاخير"
+          ],
+          "wordLevenshteinDistance": 5,
+          "characterLevenshteinDistance": 11,
+          "wordErrorRate": 0.4166666666666667,
+          "characterErrorRate": 0.19298245614035087,
+          "normalizedExactMatch": false
+        },
+        "interpretationLimit": "ASR metrics are not accent validation, exact-speech certification, or human listening approval."
+      },
+      "metricsComputed": true
+    },
+    {
+      "file": "silma-darija-line-01-local-arref.wav",
+      "expectedText": "واش كتبيع بزاف، ولكن باقي ما عارفش شحال كيبقى ليك فالأخير؟",
+      "sha256Before": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8",
+      "input": {
+        "originalSamples": 68451,
+        "sampleRate": 16000,
+        "channels": 1,
+        "durationSeconds": 4.2781875,
+        "rightPadSamples": 21760,
+        "shortPaddingSamples": 0,
+        "paddedSamples": 90211,
+        "chunkCount": 64,
+        "chunks": [
+          {
+            "start": 0,
+            "end": 9000,
+            "first": true
+          },
+          {
+            "start": 8760,
+            "end": 10440,
+            "first": false
+          },
+          {
+            "start": 10040,
+            "end": 11720,
+            "first": false
+          },
+          {
+            "start": 11320,
+            "end": 13000,
+            "first": false
+          },
+          {
+            "start": 12600,
+            "end": 14280,
+            "first": false
+          },
+          {
+            "start": 13880,
+            "end": 15560,
+            "first": false
+          },
+          {
+            "start": 15160,
+            "end": 16840,
+            "first": false
+          },
+          {
+            "start": 16440,
+            "end": 18120,
+            "first": false
+          },
+          {
+            "start": 17720,
+            "end": 19400,
+            "first": false
+          },
+          {
+            "start": 19000,
+            "end": 20680,
+            "first": false
+          },
+          {
+            "start": 20280,
+            "end": 21960,
+            "first": false
+          },
+          {
+            "start": 21560,
+            "end": 23240,
+            "first": false
+          },
+          {
+            "start": 22840,
+            "end": 24520,
+            "first": false
+          },
+          {
+            "start": 24120,
+            "end": 25800,
+            "first": false
+          },
+          {
+            "start": 25400,
+            "end": 27080,
+            "first": false
+          },
+          {
+            "start": 26680,
+            "end": 28360,
+            "first": false
+          },
+          {
+            "start": 27960,
+            "end": 29640,
+            "first": false
+          },
+          {
+            "start": 29240,
+            "end": 30920,
+            "first": false
+          },
+          {
+            "start": 30520,
+            "end": 32200,
+            "first": false
+          },
+          {
+            "start": 31800,
+            "end": 33480,
+            "first": false
+          },
+          {
+            "start": 33080,
+            "end": 34760,
+            "first": false
+          },
+          {
+            "start": 34360,
+            "end": 36040,
+            "first": false
+          },
+          {
+            "start": 35640,
+            "end": 37320,
+            "first": false
+          },
+          {
+            "start": 36920,
+            "end": 38600,
+            "first": false
+          },
+          {
+            "start": 38200,
+            "end": 39880,
+            "first": false
+          },
+          {
+            "start": 39480,
+            "end": 41160,
+            "first": false
+          },
+          {
+            "start": 40760,
+            "end": 42440,
+            "first": false
+          },
+          {
+            "start": 42040,
+            "end": 43720,
+            "first": false
+          },
+          {
+            "start": 43320,
+            "end": 45000,
+            "first": false
+          },
+          {
+            "start": 44600,
+            "end": 46280,
+            "first": false
+          },
+          {
+            "start": 45880,
+            "end": 47560,
+            "first": false
+          },
+          {
+            "start": 47160,
+            "end": 48840,
+            "first": false
+          },
+          {
+            "start": 48440,
+            "end": 50120,
+            "first": false
+          },
+          {
+            "start": 49720,
+            "end": 51400,
+            "first": false
+          },
+          {
+            "start": 51000,
+            "end": 52680,
+            "first": false
+          },
+          {
+            "start": 52280,
+            "end": 53960,
+            "first": false
+          },
+          {
+            "start": 53560,
+            "end": 55240,
+            "first": false
+          },
+          {
+            "start": 54840,
+            "end": 56520,
+            "first": false
+          },
+          {
+            "start": 56120,
+            "end": 57800,
+            "first": false
+          },
+          {
+            "start": 57400,
+            "end": 59080,
+            "first": false
+          },
+          {
+            "start": 58680,
+            "end": 60360,
+            "first": false
+          },
+          {
+            "start": 59960,
+            "end": 61640,
+            "first": false
+          },
+          {
+            "start": 61240,
+            "end": 62920,
+            "first": false
+          },
+          {
+            "start": 62520,
+            "end": 64200,
+            "first": false
+          },
+          {
+            "start": 63800,
+            "end": 65480,
+            "first": false
+          },
+          {
+            "start": 65080,
+            "end": 66760,
+            "first": false
+          },
+          {
+            "start": 66360,
+            "end": 68040,
+            "first": false
+          },
+          {
+            "start": 67640,
+            "end": 69320,
+            "first": false
+          },
+          {
+            "start": 68920,
+            "end": 70600,
+            "first": false
+          },
+          {
+            "start": 70200,
+            "end": 71880,
+            "first": false
+          },
+          {
+            "start": 71480,
+            "end": 73160,
+            "first": false
+          },
+          {
+            "start": 72760,
+            "end": 74440,
+            "first": false
+          },
+          {
+            "start": 74040,
+            "end": 75720,
+            "first": false
+          },
+          {
+            "start": 75320,
+            "end": 77000,
+            "first": false
+          },
+          {
+            "start": 76600,
+            "end": 78280,
+            "first": false
+          },
+          {
+            "start": 77880,
+            "end": 79560,
+            "first": false
+          },
+          {
+            "start": 79160,
+            "end": 80840,
+            "first": false
+          },
+          {
+            "start": 80440,
+            "end": 82120,
+            "first": false
+          },
+          {
+            "start": 81720,
+            "end": 83400,
+            "first": false
+          },
+          {
+            "start": 83000,
+            "end": 84680,
+            "first": false
+          },
+          {
+            "start": 84280,
+            "end": 85960,
+            "first": false
+          },
+          {
+            "start": 85560,
+            "end": 87240,
+            "first": false
+          },
+          {
+            "start": 86840,
+            "end": 88520,
+            "first": false
+          },
+          {
+            "start": 88120,
+            "end": 89800,
+            "first": false
+          }
+        ]
+      },
+      "generation": {
+        "promptLength": 39,
+        "plannedChunkTokens": [
+          39,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "plannedAudioTokens": 102,
+        "maxNewTokens": 64,
+        "doSample": false,
+        "endOfAudioGuard": "Precomputed max_new_tokens stops after the last audio-backed position; encoder/decoder instrumentation must agree.",
+        "generatedTokens": 64,
+        "endedByEos": false,
+        "endedByAudioLimit": true,
+        "actualAudioTokens": 102
+      },
+      "counters": {
+        "encoderCalls": 64,
+        "decoderCalls": 64,
+        "actualChunkTokens": [
+          39,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "runtimeValid": true,
+      "generatedIds": [
+        32,
+        32,
+        32,
+        33,
+        70462,
+        32,
+        32,
+        32,
+        32,
+        33,
+        51839,
+        53126,
+        32,
+        32,
+        32,
+        33,
+        121821,
+        2997,
+        32,
+        32,
+        32,
+        32,
+        33,
+        9860,
+        32,
+        32,
+        33,
+        116471,
+        4192,
+        32,
+        32,
+        33,
+        1711,
+        48542,
+        32,
+        32,
+        33,
+        2348,
+        102372,
+        32,
+        32,
+        33,
+        2046,
+        12986,
+        52813,
+        9711,
+        1559,
+        32,
+        32,
+        32,
+        32,
+        32,
+        33,
+        1648,
+        36103,
+        122425,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "rawDecodedText": " واش كتبيع بزاف ولكن باقي ما عارف شحال كيبقى ليك فالأخير",
+      "recognizedText": "واش كتبيع بزاف ولكن باقي ما عارف شحال كيبقى ليك فالأخير",
+      "checks": {
+        "candidateHashUnchanged": true,
+        "encoderDecoderCallCountsMatch": true,
+        "actualChunkGeometryMatches": true,
+        "noDecoderCallBeyondAudioLimit": true,
+        "audioConsumptionConsistent": true,
+        "nonEmptyTranscript": true
+      },
+      "sha256After": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8",
+      "candidateHashUnchanged": true,
+      "metrics": {
+        "genericVersion2": {
+          "normalizedExpectedText": "واش كتبيع بزاف ولكن باقي ما عارفش شحال كيبقى ليك فالأخير",
+          "normalizedRecognizedText": "واش كتبيع بزاف ولكن باقي ما عارف شحال كيبقى ليك فالأخير",
+          "expectedWordTokens": [
+            "واش",
+            "كتبيع",
+            "بزاف",
+            "ولكن",
+            "باقي",
+            "ما",
+            "عارفش",
+            "شحال",
+            "كيبقى",
+            "ليك",
+            "فالأخير"
+          ],
+          "recognizedWordTokens": [
+            "واش",
+            "كتبيع",
+            "بزاف",
+            "ولكن",
+            "باقي",
+            "ما",
+            "عارف",
+            "شحال",
+            "كيبقى",
+            "ليك",
+            "فالأخير"
+          ],
+          "levenshteinDistance": 1,
+          "characterSimilarity": 0.990990990990991,
+          "wordErrorRate": 0.09090909090909091,
+          "normalizedExactMatch": false
+        },
+        "mistralArabicNormalization": {
+          "normalizedExpectedText": "واش كتبيع بزاف ولكن باقي ما عارفش شحال كيبقا لك في الاخير",
+          "normalizedRecognizedText": "واش كتبيع بزاف ولكن باقي ما عارف شحال كيبقا لك في الاخير",
+          "expectedWordTokens": [
+            "واش",
+            "كتبيع",
+            "بزاف",
+            "ولكن",
+            "باقي",
+            "ما",
+            "عارفش",
+            "شحال",
+            "كيبقا",
+            "لك",
+            "في",
+            "الاخير"
+          ],
+          "recognizedWordTokens": [
+            "واش",
+            "كتبيع",
+            "بزاف",
+            "ولكن",
+            "باقي",
+            "ما",
+            "عارف",
+            "شحال",
+            "كيبقا",
+            "لك",
+            "في",
+            "الاخير"
+          ],
+          "wordLevenshteinDistance": 1,
+          "characterLevenshteinDistance": 1,
+          "wordErrorRate": 0.08333333333333333,
+          "characterErrorRate": 0.017543859649122806,
+          "normalizedExactMatch": false
+        },
+        "interpretationLimit": "ASR metrics are not accent validation, exact-speech certification, or human listening approval."
+      },
+      "metricsComputed": true
+    }
+  ],
+  "candidateHashVerification": [
+    {
+      "file": "silma-darija-line-01.wav",
+      "expectedSha256": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423",
+      "actualSha256": "caf8b4c5f26e50b114eabfc730fd960cb9e4132057a286c9467ea5f70f2a6423",
+      "unchanged": true
+    },
+    {
+      "file": "silma-darija-line-01-local-arref.wav",
+      "expectedSha256": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8",
+      "actualSha256": "e703185f6b1e3268e1c4046aba2a0e0c115788d1e1c7745d255de5641bc5e7a8",
+      "unchanged": true
+    }
+  ],
+  "automatedRawTranscriptExactMatch": false,
+  "automatedNormalizedTranscriptExactMatch": false,
+  "finishedAt": "2026-12-20T16:57:09Z"
+}
