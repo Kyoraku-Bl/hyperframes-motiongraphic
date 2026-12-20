@@ -1,0 +1,10 @@
+{
+  "name": "arena-budgetly-voxtral-qa-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pinned local runtime for independent, unapproved Budgetly audition ASR QA",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2"
+  }
+}
